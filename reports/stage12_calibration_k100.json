@@ -1,0 +1,12 @@
+{
+ "k": 100,
+ "n_bins": 24,
+ "mae_uncalibrated": 0.16386,
+ "mae_calibrated": 0.15934,
+ "mae_zero_prediction": 0.16771,
+ "pred_rms_before": 0.0346,
+ "pred_rms_after": 0.0829,
+ "true_rms": 0.2311,
+ "corr_before": 0.2655,
+ "corr_after": 0.3599
+}

@@ -1,0 +1,5 @@
+model,line,n_perturbations,pdisc_equivalent,their_discrimination_l1,their_pearson_delta,their_overlap_at_100,their_de_direction_match
+"STATE ST-SE-Replogle, zeroshot",K562,1383,0.3441,0.6559,0.1999,0.0649,0.6341
+"STATE ST-SE-Replogle, zeroshot",RPE1,1499,0.4907,0.5093,0.104,0.0162,0.5557
+"STATE ST-SE-Replogle, fewshot",K562,968,0.2549,0.7451,0.3214,0.1299,0.7194
+"STATE ST-SE-Replogle, fewshot",RPE1,1061,0.2612,0.7388,0.4682,0.227,0.7524

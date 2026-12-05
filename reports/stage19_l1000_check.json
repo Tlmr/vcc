@@ -1,0 +1,6 @@
+{
+ "targets_compared": 44,
+ "median_r": 0.0091,
+ "frac_r_above_0.2": 0.136,
+ "null_median_r_unrelated_gwps_pairs": 0.0109
+}

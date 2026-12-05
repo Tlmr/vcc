@@ -1,0 +1,13 @@
+controls: 12013 cells x 8882 genes
+  stratified: 18 strata (depth x phase), sizes 181-1323; no PCA
+  training genes: 1096
+  usable: 1096 genes
+
+[strat6] Pearson on the top-200 DE genes, 1096 genes
+      natvar_raw  natvar_cal  baseline_mean   combo
+mean      0.0580      0.0580         0.3806  0.3757
+50%       0.0438      0.0438         0.4304  0.4338
+  MAE over all genes: zero 0.0387  natvar_cal 0.0386  mean-delta 0.0377
+  median best alpha 0.20 -> r 0.4597
+  natvar_cal vs control expression: rho 0.311 | vs the binned spread sxx: rho 0.222 | vs the non-zero fraction: rho 0.313
+NOPCA_DONE

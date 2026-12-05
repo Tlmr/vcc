@@ -1,0 +1,4 @@
+line,setting,coef_r,pdisc,col_corr,first
+K562_essential,"within-line, features",0.6279,0.2171,0.3508,0.0069
+K562_essential,"within-line, degree-shuffled null",0.0433,0.4962,0.0189,0.0017
+K562_essential,"within-line, mean baseline",,0.5000,-0.0874,0.0006

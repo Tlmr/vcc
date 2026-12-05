@@ -1,0 +1,19 @@
+features,line,setting,log_norm_r,n_features
+all,K562_essential,within-line,0.4189,11229
+all,RPE1,within-line,-0.1062,11229
+all,K562_essential -> RPE1,cross-line,0.2828,11229
+curated,K562_essential,within-line,0.3951,11074
+curated,RPE1,within-line,-0.0785,11074
+curated,K562_essential -> RPE1,cross-line,0.2733,11074
+scalar,K562_essential,within-line,0.279,3
+scalar,RPE1,within-line,0.4295,3
+scalar,K562_essential -> RPE1,cross-line,0.4332,3
+network,K562_essential,within-line,0.1505,153
+network,RPE1,within-line,0.1628,153
+network,K562_essential -> RPE1,cross-line,0.0383,153
+depmap,K562_essential,within-line,0.4594,8
+depmap,RPE1,within-line,0.5374,8
+depmap,K562_essential -> RPE1,cross-line,0.5099,8
+scalar+depmap,K562_essential,within-line,0.4504,8
+scalar+depmap,RPE1,within-line,0.5412,8
+scalar+depmap,K562_essential -> RPE1,cross-line,0.5099,8

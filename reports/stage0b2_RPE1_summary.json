@@ -1,0 +1,392 @@
+{
+ "line": "RPE1",
+ "n_ntc_cells": 11485,
+ "n_genes_scored": 8744,
+ "n_splits_per_stratum": 8,
+ "group_sizes": [
+  5,
+  10,
+  20,
+  40,
+  80,
+  160,
+  320
+ ],
+ "noise_floor": [
+  {
+   "stratum": "G1",
+   "n_cells": 5,
+   "n_draws": 2368,
+   "noise_median": 0.8970047250028474,
+   "noise_mean": 0.9003048120488436,
+   "noise_p90": 0.9996103030740694
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 10,
+   "n_draws": 1184,
+   "noise_median": 0.6309391301225924,
+   "noise_mean": 0.634387212159313,
+   "noise_p90": 0.6871189468929669
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 20,
+   "n_draws": 592,
+   "noise_median": 0.444128373545993,
+   "noise_mean": 0.44395822801294954,
+   "noise_p90": 0.46956995458679573
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 40,
+   "n_draws": 296,
+   "noise_median": 0.31251346518504397,
+   "noise_mean": 0.31314135059271014,
+   "noise_p90": 0.3275878058490498
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 80,
+   "n_draws": 144,
+   "noise_median": 0.22181860787408747,
+   "noise_mean": 0.2225414326314729,
+   "noise_p90": 0.23088181414485523
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 160,
+   "n_draws": 72,
+   "noise_median": 0.16109393496227814,
+   "noise_mean": 0.16108748819605745,
+   "noise_p90": 0.16609439291019545
+  },
+  {
+   "stratum": "G1",
+   "n_cells": 320,
+   "n_draws": 32,
+   "noise_median": 0.11871226109312222,
+   "noise_mean": 0.11885395015900571,
+   "noise_p90": 0.12147964256744297
+  },
+  {
+   "stratum": "S",
+   "n_cells": 5,
+   "n_draws": 3048,
+   "noise_median": 0.8681215691694081,
+   "noise_mean": 0.8702757641719927,
+   "noise_p90": 0.9589195469022344
+  },
+  {
+   "stratum": "S",
+   "n_cells": 10,
+   "n_draws": 1520,
+   "noise_median": 0.602094128000741,
+   "noise_mean": 0.6049306973943956,
+   "noise_p90": 0.6540697243827027
+  },
+  {
+   "stratum": "S",
+   "n_cells": 20,
+   "n_draws": 760,
+   "noise_median": 0.4184602753307947,
+   "noise_mean": 0.419608315057859,
+   "noise_p90": 0.44513707224258375
+  },
+  {
+   "stratum": "S",
+   "n_cells": 40,
+   "n_draws": 376,
+   "noise_median": 0.29368258139201114,
+   "noise_mean": 0.29395124812279444,
+   "noise_p90": 0.3060631290851036
+  },
+  {
+   "stratum": "S",
+   "n_cells": 80,
+   "n_draws": 184,
+   "noise_median": 0.20805522500156748,
+   "noise_mean": 0.20815357009244173,
+   "noise_p90": 0.21407551317176066
+  },
+  {
+   "stratum": "S",
+   "n_cells": 160,
+   "n_draws": 88,
+   "noise_median": 0.14899084228062043,
+   "noise_mean": 0.14941408417374946,
+   "noise_p90": 0.1540266397283655
+  },
+  {
+   "stratum": "S",
+   "n_cells": 320,
+   "n_draws": 40,
+   "noise_median": 0.10899710252652092,
+   "noise_mean": 0.10914433714908474,
+   "noise_p90": 0.11156908980497213
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 5,
+   "n_draws": 3696,
+   "noise_median": 0.8539813893633432,
+   "noise_mean": 0.8567926623717721,
+   "noise_p90": 0.9575640352221286
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 10,
+   "n_draws": 1848,
+   "noise_median": 0.5959991822619476,
+   "noise_mean": 0.5973979457234339,
+   "noise_p90": 0.6493653775440259
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 20,
+   "n_draws": 920,
+   "noise_median": 0.4153799923030722,
+   "noise_mean": 0.41534879593990315,
+   "noise_p90": 0.4407057235026399
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 40,
+   "n_draws": 456,
+   "noise_median": 0.2903395327523737,
+   "noise_mean": 0.2909396200746633,
+   "noise_p90": 0.30527825962226995
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 80,
+   "n_draws": 224,
+   "noise_median": 0.2056339770856882,
+   "noise_mean": 0.20593839674300649,
+   "noise_p90": 0.21388236262703322
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 160,
+   "n_draws": 112,
+   "noise_median": 0.14702825955598886,
+   "noise_mean": 0.14719258278751782,
+   "noise_p90": 0.1511717022307017
+  },
+  {
+   "stratum": "G2M",
+   "n_cells": 320,
+   "n_draws": 56,
+   "noise_median": 0.10712761400129397,
+   "noise_mean": 0.10698722544946679,
+   "noise_p90": 0.1089561170463891
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 5,
+   "n_draws": 6760,
+   "noise_median": 0.8570357215380102,
+   "noise_mean": 0.8607040888381213,
+   "noise_p90": 0.9574121654820489
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 10,
+   "n_draws": 3376,
+   "noise_median": 0.5959738489544992,
+   "noise_mean": 0.5981603329798381,
+   "noise_p90": 0.6485118302236272
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 20,
+   "n_draws": 1688,
+   "noise_median": 0.4135028942759025,
+   "noise_mean": 0.4148020346337804,
+   "noise_p90": 0.44177962036706103
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 40,
+   "n_draws": 840,
+   "noise_median": 0.2891474997360476,
+   "noise_mean": 0.28978393871062635,
+   "noise_p90": 0.30333128056744973
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 80,
+   "n_draws": 416,
+   "noise_median": 0.2036218134300344,
+   "noise_mean": 0.20406152099073513,
+   "noise_p90": 0.2113539035926592
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 160,
+   "n_draws": 208,
+   "noise_median": 0.14503889161049388,
+   "noise_mean": 0.14524414624561813,
+   "noise_p90": 0.14874750735529862
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "n_cells": 320,
+   "n_draws": 104,
+   "noise_median": 0.10384839063116486,
+   "noise_mean": 0.10407052548933957,
+   "noise_p90": 0.10618088618417754
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 5,
+   "n_draws": 9160,
+   "noise_median": 0.8706783988894564,
+   "noise_mean": 0.8739587330530721,
+   "noise_p90": 0.9728381609214437
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 10,
+   "n_draws": 4576,
+   "noise_median": 0.6067171578923556,
+   "noise_mean": 0.6086803871222574,
+   "noise_p90": 0.6624810108297509
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 20,
+   "n_draws": 2288,
+   "noise_median": 0.4210001837923161,
+   "noise_mean": 0.4220852757598648,
+   "noise_p90": 0.4494750908912933
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 40,
+   "n_draws": 1144,
+   "noise_median": 0.29462546316561156,
+   "noise_mean": 0.29483539489580773,
+   "noise_p90": 0.30885797613398547
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 80,
+   "n_draws": 568,
+   "noise_median": 0.20756488972424314,
+   "noise_mean": 0.2077873057233736,
+   "noise_p90": 0.21560323421369193
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 160,
+   "n_draws": 280,
+   "noise_median": 0.14696147719914243,
+   "noise_mean": 0.1472433268512977,
+   "noise_p90": 0.15153712770182873
+  },
+  {
+   "stratum": "unstratified",
+   "n_cells": 320,
+   "n_draws": 136,
+   "noise_median": 0.10549371788856271,
+   "noise_mean": 0.1055547766920835,
+   "noise_p90": 0.10779882606758347
+  }
+ ],
+ "cell_budget": [
+  {
+   "stratum": "G1",
+   "median_cells_per_perturbation": 34.0,
+   "q25_cells": 22.0,
+   "q75_cells": 52.0,
+   "perturbations_with_0_cells": 0,
+   "perturbations_ge_10_cells": 2305,
+   "perturbations_ge_20_cells": 1923
+  },
+  {
+   "stratum": "S",
+   "median_cells_per_perturbation": 12.0,
+   "q25_cells": 3.0,
+   "q75_cells": 32.0,
+   "perturbations_with_0_cells": 153,
+   "perturbations_ge_10_cells": 1308,
+   "perturbations_ge_20_cells": 927
+  },
+  {
+   "stratum": "G2M",
+   "median_cells_per_perturbation": 17.0,
+   "q25_cells": 5.0,
+   "q75_cells": 39.0,
+   "perturbations_with_0_cells": 88,
+   "perturbations_ge_10_cells": 1526,
+   "perturbations_ge_20_cells": 1101
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "median_cells_per_perturbation": 28.0,
+   "q25_cells": 9.0,
+   "q75_cells": 71.0,
+   "perturbations_with_0_cells": 44,
+   "perturbations_ge_10_cells": 1774,
+   "perturbations_ge_20_cells": 1408
+  },
+  {
+   "stratum": "unstratified",
+   "median_cells_per_perturbation": 72.0,
+   "q25_cells": 41.0,
+   "q75_cells": 117.0,
+   "perturbations_with_0_cells": 0,
+   "perturbations_ge_10_cells": 2354,
+   "perturbations_ge_20_cells": 2204
+  }
+ ],
+ "null_genes_past_2sd": {
+  "G1": {
+   "20": 416.5,
+   "80": 405.5
+  },
+  "S": {
+   "20": 414.0,
+   "80": 408.0
+  },
+  "G2M": {
+   "20": 412.0,
+   "80": 400.0
+  },
+  "cycling (S+G2M)": {
+   "20": 412.0,
+   "80": 401.0
+  },
+  "unstratified": {
+   "20": 415.0,
+   "80": 400.0
+  }
+ },
+ "depth_delta_log10_libsize": {
+  "G1": {
+   "median_delta_log10_libsize": 0.01540356781333685,
+   "p10": -0.07445129752159119,
+   "p90": 0.10800115764141083,
+   "frac_abs_gt_0.1": 0.17509402423735895
+  },
+  "S": {
+   "median_delta_log10_libsize": 0.015870671719312668,
+   "p10": -0.03924953565001488,
+   "p90": 0.12345009297132492,
+   "frac_abs_gt_0.1": 0.15294609277058085
+  },
+  "G2M": {
+   "median_delta_log10_libsize": 0.016224553808569908,
+   "p10": -0.047677069902420044,
+   "p90": 0.12266146391630173,
+   "frac_abs_gt_0.1": 0.17175094024237358
+  }
+ },
+ "stage0_silent_gene_floor": {
+  "n_silent_perturbations": 217,
+  "silent_rms_log2fc_median": 0.08891016244888306,
+  "all_rms_log2fc_median": 0.16721473634243011,
+  "note": "pseudobulk rows, one per guide; no phase resolution -- scale reference only"
+ }
+}

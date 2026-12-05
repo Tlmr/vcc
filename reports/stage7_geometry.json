@@ -1,0 +1,282 @@
+[
+ {
+  "what": "replicate ceiling",
+  "line": "K562_essential",
+  "geometry": "l1",
+  "pdisc": 0.11352806296148436,
+  "first": 0.1607700312174818
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "K562_essential",
+  "geometry": "l2",
+  "pdisc": 0.07128912545007506,
+  "first": 0.2898022892819979
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "K562_essential",
+  "geometry": "cosine",
+  "pdisc": 0.03292975768668872,
+  "first": 0.39438085327783556
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "K562_essential",
+  "geometry": "z-cosine",
+  "pdisc": 0.03273095817572468,
+  "first": 0.39490114464099896
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "K562_essential",
+  "geometry": "z-l1",
+  "pdisc": 0.1281514733102177,
+  "first": 0.14672216441207075
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "RPE1",
+  "geometry": "l1",
+  "pdisc": 0.05020925758754101,
+  "first": 0.28832318760376313
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "RPE1",
+  "geometry": "l2",
+  "pdisc": 0.025055754016771247,
+  "first": 0.4643054786939679
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "RPE1",
+  "geometry": "cosine",
+  "pdisc": 0.02405313163218467,
+  "first": 0.5207526286662977
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "RPE1",
+  "geometry": "z-cosine",
+  "pdisc": 0.023926884559308855,
+  "first": 0.5201992252351965
+ },
+ {
+  "what": "replicate ceiling",
+  "line": "RPE1",
+  "geometry": "z-l1",
+  "pdisc": 0.07096525692811455,
+  "first": 0.2689540675152186
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "K562_essential",
+  "geometry": "l1",
+  "pdisc": 0.3732318495649293,
+  "first": 0.004004576659038902
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "K562_essential",
+  "geometry": "l2",
+  "pdisc": 0.35940985461837816,
+  "first": 0.004004576659038902
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "K562_essential",
+  "geometry": "cosine",
+  "pdisc": 0.21758254425042473,
+  "first": 0.007437070938215103
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "K562_essential",
+  "geometry": "z-cosine",
+  "pdisc": 0.21711819804856705,
+  "first": 0.007437070938215103
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "K562_essential",
+  "geometry": "z-l1",
+  "pdisc": 0.27540150555578113,
+  "first": 0.010297482837528604
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "K562_essential",
+  "geometry": "l1",
+  "pdisc": 0.5,
+  "first": 0.0005720823798627002
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "K562_essential",
+  "geometry": "l2",
+  "pdisc": 0.5,
+  "first": 0.0005720823798627002
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "K562_essential",
+  "geometry": "cosine",
+  "pdisc": 0.4999996725344133,
+  "first": 0.0005720823798627002
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "K562_essential",
+  "geometry": "z-cosine",
+  "pdisc": 0.5,
+  "first": 0.0005720823798627002
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "K562_essential",
+  "geometry": "z-l1",
+  "pdisc": 0.5,
+  "first": 0.0005720823798627002
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "RPE1",
+  "geometry": "l1",
+  "pdisc": 0.3968232430387658,
+  "first": 0.0038461538461538464
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "RPE1",
+  "geometry": "l2",
+  "pdisc": 0.37258638838177005,
+  "first": 0.0057692307692307696
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "RPE1",
+  "geometry": "cosine",
+  "pdisc": 0.2587806943964737,
+  "first": 0.008974358974358974
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "RPE1",
+  "geometry": "z-cosine",
+  "pdisc": 0.258239173697801,
+  "first": 0.008974358974358974
+ },
+ {
+  "what": "Stage 5 within-line",
+  "line": "RPE1",
+  "geometry": "z-l1",
+  "pdisc": 0.29076742158846075,
+  "first": 0.008333333333333333
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "RPE1",
+  "geometry": "l1",
+  "pdisc": 0.5,
+  "first": 0.000641025641025641
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "RPE1",
+  "geometry": "l2",
+  "pdisc": 0.5,
+  "first": 0.000641025641025641
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "RPE1",
+  "geometry": "cosine",
+  "pdisc": 0.5,
+  "first": 0.000641025641025641
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "RPE1",
+  "geometry": "z-cosine",
+  "pdisc": 0.5,
+  "first": 0.000641025641025641
+ },
+ {
+  "what": "mean baseline (Stage 5 within-line)",
+  "line": "RPE1",
+  "geometry": "z-l1",
+  "pdisc": 0.5,
+  "first": 0.000641025641025641
+ },
+ {
+  "what": "Stage 5 cross-line",
+  "line": "K562_essential -> RPE1",
+  "geometry": "l1",
+  "pdisc": 0.4802956944296652,
+  "first": 0.0015910898965791568
+ },
+ {
+  "what": "Stage 5 cross-line",
+  "line": "K562_essential -> RPE1",
+  "geometry": "l2",
+  "pdisc": 0.47995999473014817,
+  "first": 0.0015910898965791568
+ },
+ {
+  "what": "Stage 5 cross-line",
+  "line": "K562_essential -> RPE1",
+  "geometry": "cosine",
+  "pdisc": 0.3606130509908842,
+  "first": 0.007159904534606206
+ },
+ {
+  "what": "Stage 5 cross-line",
+  "line": "K562_essential -> RPE1",
+  "geometry": "z-cosine",
+  "pdisc": 0.3579179524598554,
+  "first": 0.007159904534606206
+ },
+ {
+  "what": "Stage 5 cross-line",
+  "line": "K562_essential -> RPE1",
+  "geometry": "z-l1",
+  "pdisc": 0.389459156114295,
+  "first": 0.006364359586316627
+ },
+ {
+  "what": "mean baseline (Stage 5 cross-line)",
+  "line": "K562_essential -> RPE1",
+  "geometry": "l1",
+  "pdisc": 0.4999993666043405,
+  "first": 0.0007955449482895784
+ },
+ {
+  "what": "mean baseline (Stage 5 cross-line)",
+  "line": "K562_essential -> RPE1",
+  "geometry": "l2",
+  "pdisc": 0.5,
+  "first": 0.0007955449482895784
+ },
+ {
+  "what": "mean baseline (Stage 5 cross-line)",
+  "line": "K562_essential -> RPE1",
+  "geometry": "cosine",
+  "pdisc": 0.5,
+  "first": 0.0007955449482895784
+ },
+ {
+  "what": "mean baseline (Stage 5 cross-line)",
+  "line": "K562_essential -> RPE1",
+  "geometry": "z-cosine",
+  "pdisc": 0.5,
+  "first": 0.0007955449482895784
+ },
+ {
+  "what": "mean baseline (Stage 5 cross-line)",
+  "line": "K562_essential -> RPE1",
+  "geometry": "z-l1",
+  "pdisc": 0.5,
+  "first": 0.0007955449482895784
+ }
+]

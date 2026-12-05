@@ -1,0 +1,152 @@
+{
+ "target": "per-gene-centred level, shrinkage c=5",
+ "shared_genes": 7223,
+ "shared_perturbations": 1468,
+ "raw_pdisc": {
+  "K562_essential": 0.0327,
+  "RPE1": 0.0239
+ },
+ "raw_r_full": {
+  "K562_essential": 0.5532,
+  "RPE1": 0.7785
+ },
+ "best_denoiser": {
+  "line": "RPE1",
+  "basis": "pca",
+  "k": 100,
+  "pdisc": 0.0396,
+  "r_full": 0.8526
+ },
+ "transfer": [
+  {
+   "method": "pca",
+   "k": 5,
+   "within_basis_K562": 0.9820819950000109,
+   "within_basis_RPE1": 0.9872579577011795,
+   "cross_basis": 0.48430576143410675,
+   "permuted_null": 0.02994641079279047,
+   "cross_over_ceiling_basis": 0.4918457687001395,
+   "within_coef_K562": 0.9426986792403855,
+   "within_coef_RPE1": 0.9487058818601041,
+   "cross_coef": 0.5651449958285459,
+   "cross_over_ceiling_coef": 0.597592929034414
+  },
+  {
+   "method": "pca",
+   "k": 10,
+   "within_basis_K562": 0.8732140710091245,
+   "within_basis_RPE1": 0.9090790256152472,
+   "cross_basis": 0.3753412921858833,
+   "permuted_null": 0.031055512743388088,
+   "cross_over_ceiling_basis": 0.4211891892492569,
+   "within_coef_K562": 0.8898748875833848,
+   "within_coef_RPE1": 0.9350282891012626,
+   "cross_coef": 0.505933779045451,
+   "cross_over_ceiling_coef": 0.5544773942084917
+  },
+  {
+   "method": "pca",
+   "k": 20,
+   "within_basis_K562": 0.735827860504488,
+   "within_basis_RPE1": 0.7908557087884645,
+   "cross_basis": 0.32164255267630665,
+   "permuted_null": 0.027270637668562712,
+   "cross_over_ceiling_basis": 0.4213611243949757,
+   "within_coef_K562": 0.8603690920427516,
+   "within_coef_RPE1": 0.885503239241823,
+   "cross_coef": 0.4677071969890531,
+   "cross_over_ceiling_coef": 0.5357862526464628
+  },
+  {
+   "method": "pca",
+   "k": 50,
+   "within_basis_K562": 0.5159205145882209,
+   "within_basis_RPE1": 0.6083677095787724,
+   "cross_basis": 0.2345598790814666,
+   "permuted_null": 0.026939154323486775,
+   "cross_over_ceiling_basis": 0.4172593362440606,
+   "within_coef_K562": 0.7788312399196389,
+   "within_coef_RPE1": 0.818884854388202,
+   "cross_coef": 0.37231664306663986,
+   "cross_over_ceiling_coef": 0.4660610785521743
+  },
+  {
+   "method": "pca",
+   "k": 100,
+   "within_basis_K562": 0.32402012941568137,
+   "within_basis_RPE1": 0.4038392753543933,
+   "cross_basis": 0.1722815879782543,
+   "permuted_null": 0.030189194613807528,
+   "cross_over_ceiling_basis": 0.4733924899484586,
+   "within_coef_K562": 0.5638466827239448,
+   "within_coef_RPE1": 0.7369607657704047,
+   "cross_coef": 0.32375919502758504,
+   "cross_over_ceiling_coef": 0.4977818898597603
+  },
+  {
+   "method": "nmf",
+   "k": 5,
+   "within_basis_K562": 0.9923085253026185,
+   "within_basis_RPE1": 0.9949102462455658,
+   "cross_basis": 0.46691886138236927,
+   "permuted_null": 0.030434460630915483,
+   "cross_over_ceiling_basis": 0.46992195128934533,
+   "within_coef_K562": 0.9265274172599506,
+   "within_coef_RPE1": 0.9133959820902301,
+   "cross_coef": 0.5810884406054027,
+   "cross_over_ceiling_coef": 0.6316441660675982
+  },
+  {
+   "method": "nmf",
+   "k": 10,
+   "within_basis_K562": 0.979588218973667,
+   "within_basis_RPE1": 0.9878848402798417,
+   "cross_basis": 0.5187892029634039,
+   "permuted_null": 0.03450282877194157,
+   "cross_over_ceiling_basis": 0.5273660043510237,
+   "within_coef_K562": 0.8908832667464373,
+   "within_coef_RPE1": 0.8811912003279472,
+   "cross_coef": 0.5096430264345458,
+   "cross_over_ceiling_coef": 0.575193690675927
+  },
+  {
+   "method": "nmf",
+   "k": 20,
+   "within_basis_K562": 0.8255539658718523,
+   "within_basis_RPE1": 0.8914219489567978,
+   "cross_basis": 0.5178084990014723,
+   "permuted_null": 0.030068177840451883,
+   "cross_over_ceiling_basis": 0.603163381069499,
+   "within_coef_K562": 0.8717329936840295,
+   "within_coef_RPE1": 0.8716903475510269,
+   "cross_coef": 0.41748176086364475,
+   "cross_over_ceiling_coef": 0.4789218441550714
+  },
+  {
+   "method": "nmf",
+   "k": 50,
+   "within_basis_K562": 0.7929104004982215,
+   "within_basis_RPE1": 0.833888823402654,
+   "cross_basis": 0.47868337952154816,
+   "permuted_null": 0.03416013728344556,
+   "cross_over_ceiling_basis": 0.5884971820600222,
+   "within_coef_K562": 0.8286570723615481,
+   "within_coef_RPE1": 0.8639182444427247,
+   "cross_coef": 0.41658506751569424,
+   "cross_over_ceiling_coef": 0.4922499617946013
+  },
+  {
+   "method": "nmf",
+   "k": 100,
+   "within_basis_K562": 0.6650341420993715,
+   "within_basis_RPE1": 0.7775672732816206,
+   "cross_basis": 0.45460068968001727,
+   "permuted_null": 0.03584078219375912,
+   "cross_over_ceiling_basis": 0.6302512736131718,
+   "within_coef_K562": 0.6568749656089542,
+   "within_coef_RPE1": 0.77443627435861,
+   "cross_coef": 0.33383631470589914,
+   "cross_over_ceiling_coef": 0.4664762008205349
+  }
+ ]
+}

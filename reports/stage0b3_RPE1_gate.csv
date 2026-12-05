@@ -1,0 +1,7 @@
+scheme,stratum,median_cells,median_signal_rms_log2fc,noise_at_median_cells,n_swamp,gate_pass,perturbations_snr_ge_2,perturbations_snr_ge_1,median_snr,depth_variance_removed
+phase3,G1,34.0000,0.3809,0.3450,27.7697,True,111,1800,1.1305,0.0130
+phase3,S,12.0000,0.3148,0.5476,36.2568,False,2,1085,1.0090,0.0055
+phase3,G2M,17.0000,0.3005,0.4545,38.7888,False,5,1302,1.0286,0.0049
+cycle2,G1,34.0000,0.3809,0.3450,27.7697,True,111,1800,1.1305,0.0130
+cycle2,cycling (S+G2M),28.0000,0.2558,0.3518,52.4051,False,10,1565,1.0610,0.0078
+none,unstratified,72.0000,0.3220,0.2213,34.4467,True,349,2249,1.3805,

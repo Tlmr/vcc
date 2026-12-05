@@ -1,0 +1,78 @@
+{
+ "line": "RPE1",
+ "n_cells": 247914,
+ "n_genes": 8749,
+ "n_expressed_genes": 8744,
+ "n_ntc_cells": 11485,
+ "n_perturbations": 2393,
+ "n_perturbations_ge_min_cells": 2204,
+ "median_cells_per_perturbation": 72.0,
+ "ntc_phase_fractions": {
+  "G1": 0.2613,
+  "S": 0.3346,
+  "G2M": 0.4041
+ },
+ "ntc_gem_group_tv_to_global_median": 0.03834603681360321,
+ "ntc_gem_group_tv_to_global_max": 0.08988462294425492,
+ "tv_quantiles_ok": {
+  "0.1": 0.04458531189022222,
+  "0.25": 0.08678741586448305,
+  "0.5": 0.2664557548212631,
+  "0.75": 0.4873196027922756,
+  "0.9": 0.6101532216602376,
+  "0.99": 0.7076501654541152
+ },
+ "null_tv_median_ok": 0.06426584550099487,
+ "excess_tv_quantiles_ok": {
+  "0.25": 0.033230172240675294,
+  "0.5": 0.1955605374404254,
+  "0.75": 0.40354635608506,
+  "0.9": 0.5298722626625552
+ },
+ "frac_perturbations_shift_p<0.01": 0.6551724137931034,
+ "frac_perturbations_shift_p<0.001": 0.6551724137931034,
+ "frac_perturbations_tv>0.05": 0.8756805807622504,
+ "frac_perturbations_tv>0.10": 0.7164246823956443,
+ "spearman_tv_vs_de_norm": [
+  0.9064142347510267,
+  0.0,
+  2204
+ ],
+ "spearman_excess_tv_vs_de_norm": [
+  0.8700394584869182,
+  0.0,
+  2204
+ ],
+ "spearman_tv_vs_de_norm_pseudobulk_stage0": [
+  0.8885928633246117,
+  0.0,
+  2204
+ ],
+ "spearman_tv_vs_n_cells": [
+  -0.567991480458534,
+  1.6833511576082745e-188,
+  2204
+ ],
+ "spearman_de_norm_vs_n_cells": [
+  -0.7487058013636746,
+  0.0,
+  2204
+ ],
+ "comp_share_quantiles_ok": {
+  "0.25": 0.13966777774379413,
+  "0.5": 0.3085630169942539,
+  "0.75": 0.435343611978138,
+  "0.9": 0.5066275970093883
+ },
+ "comp_share_median_top_decile_de": 0.4549236369440596,
+ "comp_r2_median_ok": 0.1879282051073447,
+ "comp_r2_median_top_decile_de": 0.39060563576933005,
+ "comp_cos_median_ok": 0.4335068208096147,
+ "comp_cos_median_top_decile_de": 0.624984508423475,
+ "signature_genes_missing": {
+  "S": [
+   "E2F8"
+  ],
+  "G2M": []
+ }
+}

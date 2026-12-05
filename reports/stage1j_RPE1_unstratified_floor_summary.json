@@ -1,0 +1,57 @@
+{
+ "line": "RPE1",
+ "stratum": "unstratified",
+ "n_genes_subsystem": 1928,
+ "n_ambiguous_symbols_dropped": 1,
+ "n_perturbations": 1928,
+ "gene_scale": "floor",
+ "floor_law_a": 1.949760651981324,
+ "floor_law_b": -0.5087992541675362,
+ "median_cells": 75.0,
+ "network": {
+  "curated signed": {
+   "omnipath_signalling": {
+    "pairs_in_subsystem": 602,
+    "new_edges": 600
+   },
+   "dorothea": {
+    "pairs_in_subsystem": 115,
+    "new_edges": 111
+   },
+   "edges_in_subsystem": 711,
+   "genes_with_regulators": 381,
+   "genes_that_regulate_something": 220,
+   "median_regulators_per_gene": 0.0
+  },
+  "curated + complexes": {
+   "omnipath_signalling": {
+    "pairs_in_subsystem": 602,
+    "new_edges": 600
+   },
+   "dorothea": {
+    "pairs_in_subsystem": 115,
+    "new_edges": 111
+   },
+   "enzsub": {
+    "pairs_in_subsystem": 1869,
+    "new_edges": 635
+   },
+   "complexes": {
+    "pairs_in_subsystem": 159856,
+    "new_edges": 42805
+   },
+   "edges_in_subsystem": 44151,
+   "genes_with_regulators": 1771,
+   "genes_that_regulate_something": 1764,
+   "median_regulators_per_gene": 14.0
+  }
+ },
+ "best": {
+  "estimator": "curated + complexes",
+  "lam": 10.0,
+  "col_corr": -0.007668123854383593,
+  "pdisc": 0.4712244016777696,
+  "eig_max_before_shift": -0.012649362052052554,
+  "diagonal_shift": 0.03735063794794745
+ }
+}

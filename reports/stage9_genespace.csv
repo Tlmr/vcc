@@ -1,0 +1,4 @@
+gene space,n_genes,l1,ceiling_l1,z-cosine,ceiling_z-cosine
+"all 8,562 genes",8562,0.245,,0.1736,
+"top 2,000 by variance",2000,0.2204,,0.174,
+"random 2,000",2000,0.247,,0.1828,

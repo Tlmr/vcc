@@ -1,0 +1,184 @@
+{
+ "published": [
+  {
+   "model": "STATE ST-SE-Replogle, zeroshot",
+   "line": "K562",
+   "n_perturbations": 1383,
+   "pdisc_equivalent": 0.3441,
+   "their_discrimination_l1": 0.6559,
+   "their_pearson_delta": 0.1999,
+   "their_overlap_at_100": 0.0649,
+   "their_de_direction_match": 0.6341
+  },
+  {
+   "model": "STATE ST-SE-Replogle, zeroshot",
+   "line": "RPE1",
+   "n_perturbations": 1499,
+   "pdisc_equivalent": 0.4907,
+   "their_discrimination_l1": 0.5093,
+   "their_pearson_delta": 0.104,
+   "their_overlap_at_100": 0.0162,
+   "their_de_direction_match": 0.5557
+  },
+  {
+   "model": "STATE ST-SE-Replogle, fewshot",
+   "line": "K562",
+   "n_perturbations": 968,
+   "pdisc_equivalent": 0.2549,
+   "their_discrimination_l1": 0.7451,
+   "their_pearson_delta": 0.3214,
+   "their_overlap_at_100": 0.1299,
+   "their_de_direction_match": 0.7194
+  },
+  {
+   "model": "STATE ST-SE-Replogle, fewshot",
+   "line": "RPE1",
+   "n_perturbations": 1061,
+   "pdisc_equivalent": 0.2612,
+   "their_discrimination_l1": 0.7388,
+   "their_pearson_delta": 0.4682,
+   "their_overlap_at_100": 0.227,
+   "their_de_direction_match": 0.7524
+  }
+ ],
+ "ours": [
+  {
+   "model": "Stage 5, within-line, held-out genes",
+   "line": "K562",
+   "pdisc_equivalent": 0.217,
+   "our_col_corr": 0.351
+  },
+  {
+   "model": "Stage 5, within-line, held-out genes",
+   "line": "RPE1",
+   "pdisc_equivalent": 0.258,
+   "our_col_corr": 0.39
+  },
+  {
+   "model": "Stage 5, cross-line (K562 -> RPE1), genes never trained on",
+   "line": "RPE1",
+   "pdisc_equivalent": 0.358,
+   "our_col_corr": 0.111
+  },
+  {
+   "model": "mean-profile baseline",
+   "line": "both",
+   "pdisc_equivalent": 0.5,
+   "our_col_corr": NaN
+  },
+  {
+   "model": "replicate ceiling (same perturbation, disjoint cells)",
+   "line": "K562",
+   "pdisc_equivalent": 0.033,
+   "our_col_corr": 0.553
+  },
+  {
+   "model": "replicate ceiling (same perturbation, disjoint cells)",
+   "line": "RPE1",
+   "pdisc_equivalent": 0.024,
+   "our_col_corr": 0.779
+  }
+ ],
+ "rescored": [
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "l1",
+   "target_gene_excluded": false,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.34431430655269224,
+   "first": 0.005061460592913955
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "l2",
+   "target_gene_excluded": false,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.32334016635745405,
+   "first": 0.007953723788864787
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "cosine",
+   "target_gene_excluded": false,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.2682704914859264,
+   "first": 0.02675343456254519
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "z-cosine",
+   "target_gene_excluded": false,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.2690511095554558,
+   "first": 0.02675343456254519
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "z-l1",
+   "target_gene_excluded": false,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.3665791872154433,
+   "first": 0.021691973969631236
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "l1",
+   "target_gene_excluded": true,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.3441803667230679,
+   "first": 0.005061460592913955
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "l2",
+   "target_gene_excluded": true,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.32302886089406935,
+   "first": 0.007953723788864787
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "cosine",
+   "target_gene_excluded": true,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.26822497287195246,
+   "first": 0.03181489515545915
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "z-cosine",
+   "target_gene_excluded": true,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.26908302490548347,
+   "first": 0.03253796095444685
+  },
+  {
+   "line": "K562",
+   "split": "zeroshot",
+   "geometry": "z-l1",
+   "target_gene_excluded": true,
+   "n_perturbations": 1383,
+   "n_genes": 2000,
+   "pdisc": 0.36839574615472354,
+   "first": 0.021691973969631236
+  }
+ ]
+}

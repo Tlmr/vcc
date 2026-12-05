@@ -1,0 +1,9 @@
+{
+ "global_scale_fitted_on_train": 0.3462,
+ "scaled_lookup": 0.0355,
+ "plus_constant_offset": 0.1947,
+ "plus_essentiality_modulated": 0.2192,
+ "offset_norm": 13.1415,
+ "modulation_norm": 9.581,
+ "corr_offset_modulation": 0.987
+}

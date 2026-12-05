@@ -1,0 +1,26 @@
+estimator,lam,col_corr,pdisc
+curated + complexes,10.0000,-0.0077,0.4712
+curated + complexes,100.0000,-0.0079,0.4714
+curated + complexes,1.0000,-0.0077,0.4717
+curated + complexes,0.1000,-0.0077,0.4717
+curated + complexes,0.0010,-0.0077,0.4717
+curated + complexes,0.0100,-0.0077,0.4717
+screened k=30,100.0000,-0.0032,0.4872
+screened k=30,10.0000,-0.0029,0.4875
+screened k=30,1.0000,-0.0029,0.4875
+screened k=30,0.1000,-0.0029,0.4875
+screened k=30,0.0010,-0.0029,0.4875
+screened k=30,0.0100,-0.0029,0.4875
+curated signed,100.0000,-0.0006,0.4990
+curated signed,10.0000,-0.0006,0.4990
+curated signed,0.0100,-0.0006,0.4990
+curated signed,0.0010,-0.0006,0.4990
+curated signed,0.1000,-0.0006,0.4990
+curated signed,1.0000,-0.0006,0.4990
+mean profile,,0.2808,0.4997
+dense,100.0000,-0.0002,0.5028
+dense,1.0000,-0.0002,0.5033
+dense,10.0000,-0.0005,0.5041
+dense,0.1000,-0.0004,0.5060
+dense,0.0010,-0.0004,0.5070
+dense,0.0100,-0.0004,0.5072

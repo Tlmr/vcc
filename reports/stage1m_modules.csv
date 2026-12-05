@@ -1,0 +1,171 @@
+module,n_genes,source,within_K562_essential_r,within_K562_essential_sign,median_cells_K562_essential,within_RPE1_r,within_RPE1_sign,median_cells_RPE1,cross_r,cross_sign
+complexes (CORUM/hu.MAP):ProTalpha C5 complex,4,complexes (CORUM/hu.MAP),0.8727,1.0000,161.0000,0.9560,1.0000,34.0000,0.9230,1.0000
+complexes (CORUM/hu.MAP):ACTB-ANP32A-C1QBP-PSMA1-PTMA-PSMA1 complex,5,complexes (CORUM/hu.MAP),0.7535,1.0000,168.0000,0.9401,1.0000,45.0000,0.8969,1.0000
+complexes (CORUM/hu.MAP):TIP60 histone acetylase complex,4,complexes (CORUM/hu.MAP),0.7010,1.0000,164.5000,0.2838,0.6667,27.0000,0.7558,1.0000
+complexes (CORUM/hu.MAP):DNA-PK-Ku-eIF2-NF90-NF45 complex,7,complexes (CORUM/hu.MAP),0.6943,1.0000,88.0000,0.5171,1.0000,69.0000,0.7141,1.0000
+"complexes (CORUM/hu.MAP):EIF3 core complex (EIF3A, EIF3B, EIF3G, EIF3I)",4,complexes (CORUM/hu.MAP),0.7781,1.0000,64.0000,0.5073,,71.0000,0.6860,1.0000
+"complexes (CORUM/hu.MAP):EIF3 complex (EIF3A, EIF3B, EIF3G, EIF3I, EIF3C)",4,complexes (CORUM/hu.MAP),0.7781,1.0000,64.0000,0.5073,,71.0000,0.6860,1.0000
+complexes (CORUM/hu.MAP):CHTOP-methylosome complex,5,complexes (CORUM/hu.MAP),0.2328,0.6667,86.0000,0.1973,0.3333,111.0000,0.6084,1.0000
+complexes (CORUM/hu.MAP):53BP1-containing complex,4,complexes (CORUM/hu.MAP),0.5995,1.0000,156.5000,0.6912,1.0000,72.5000,0.5920,1.0000
+"complexes (CORUM/hu.MAP):Ubiquitin E3 ligase (CDC34, NEDD8, BTRC, CUL1, SKP1A, RBX1)",4,complexes (CORUM/hu.MAP),0.8075,1.0000,131.5000,0.3089,1.0000,67.0000,0.5849,1.0000
+complexes (CORUM/hu.MAP):SMG-1-UPF-ERF1-ERF3 complex (SURF),4,complexes (CORUM/hu.MAP),-0.5453,0.0000,80.0000,0.7358,,49.0000,0.5772,1.0000
+"complexes (CORUM/hu.MAP):NPC subcomplex (NUP98, NUP107, NUP133, NUP160)",4,complexes (CORUM/hu.MAP),0.2458,,303.5000,0.1728,1.0000,108.0000,0.5744,1.0000
+complexes (CORUM/hu.MAP):p400-associated complex,5,complexes (CORUM/hu.MAP),0.3630,0.5000,168.0000,0.1934,1.0000,68.0000,0.5631,1.0000
+complexes (CORUM/hu.MAP):CRM1-RAN-PHAX-CBC complex (cap binding complex),5,complexes (CORUM/hu.MAP),0.4464,1.0000,207.0000,-0.0478,0.5000,46.0000,0.5373,1.0000
+complexes (CORUM/hu.MAP):MCM2-MCM4-MCM6-MCM7 complex,4,complexes (CORUM/hu.MAP),-0.1230,0.5000,112.5000,0.4010,1.0000,44.5000,0.5262,1.0000
+complexes (CORUM/hu.MAP):5FMC (Friends of Methylated Chtop) complex,4,complexes (CORUM/hu.MAP),-0.1791,,94.0000,0.4261,,75.0000,0.5176,1.0000
+complexes (CORUM/hu.MAP):RNA pol II containing coactivator complex Tat-SF,5,complexes (CORUM/hu.MAP),0.5461,1.0000,298.0000,-0.0959,0.5000,32.0000,0.5032,1.0000
+Reactome:Recycling of eIF2:GDP,8,Reactome,0.3577,1.0000,210.5000,0.4917,1.0000,92.5000,0.5005,1.0000
+"complexes (CORUM/hu.MAP):EIF3 complex (EIF3A, EIF3B, EIF3G, EIF3I, EIF3J)",5,complexes (CORUM/hu.MAP),0.7873,1.0000,67.0000,0.5039,1.0000,66.0000,0.4923,1.0000
+Reactome:SLBP Dependent Processing of Replication-Dependent Histone Pre-mRNAs,9,Reactome,0.7124,1.0000,182.0000,0.1813,0.7143,49.0000,0.4445,0.8571
+complexes (CORUM/hu.MAP):DDX11-RAD21-SMC1A-SMC3 complex,4,complexes (CORUM/hu.MAP),-0.2718,0.3333,122.5000,0.3251,1.0000,68.0000,0.4347,1.0000
+WikiPathways:nsp1 from SARS CoV 2 inhibits translation initiation in the host cell,15,WikiPathways,0.7157,1.0000,120.0000,0.3270,1.0000,62.0000,0.4028,0.8500
+complexes (CORUM/hu.MAP):Postsplicing complex,6,complexes (CORUM/hu.MAP),0.1648,1.0000,131.0000,-0.1794,0.0000,41.0000,0.4028,0.7500
+complexes (CORUM/hu.MAP):LAS1L-PELP1-TEX10-WDR18-NOL9-SENP3  complex,5,complexes (CORUM/hu.MAP),0.2282,1.0000,83.0000,-0.0058,0.0000,72.0000,0.3876,1.0000
+complexes (CORUM/hu.MAP):NELF,4,complexes (CORUM/hu.MAP),0.3952,1.0000,114.5000,0.3246,1.0000,105.5000,0.3806,0.0000
+"complexes (CORUM/hu.MAP):TRBP containing complex (DICER, RPL7A, EIF6, MOV10 and subunits of the 60S ribosomal particle)",23,complexes (CORUM/hu.MAP),0.5764,0.9452,220.0000,0.4866,0.8333,54.0000,0.3753,0.8333
+complexes (CORUM/hu.MAP):PA28-20S proteasome,16,complexes (CORUM/hu.MAP),0.4088,0.9211,132.0000,0.0597,0.7917,47.0000,0.3565,0.9600
+"Reactome:Antigen processing: Ub, ATP-independent proteasomal degradation",16,Reactome,0.4088,0.9211,132.0000,0.0597,0.7917,47.0000,0.3565,0.9600
+Reactome:TFAP2A acts as a transcriptional repressor during retinoic acid induced cell differentiation,4,Reactome,0.3217,1.0000,82.0000,0.3680,1.0000,43.0000,0.3491,1.0000
+complexes (CORUM/hu.MAP):KNL1-MIS12-NDC80-SPC24-ZWINT complex,4,complexes (CORUM/hu.MAP),-0.0035,,90.0000,0.4236,1.0000,60.0000,0.3488,1.0000
+complexes (CORUM/hu.MAP):12S U11 snRNP,14,complexes (CORUM/hu.MAP),0.5115,0.9600,157.0000,0.0944,0.6000,55.0000,0.3177,0.8235
+complexes (CORUM/hu.MAP):6S methyltransferase and RG-containing Sm proteins complex,7,complexes (CORUM/hu.MAP),0.8883,1.0000,182.0000,0.2395,0.8000,55.0000,0.3135,0.8000
+complexes (CORUM/hu.MAP):BRD4-RFC complex,6,complexes (CORUM/hu.MAP),0.1851,0.6000,113.5000,-0.0995,1.0000,58.5000,0.3028,0.5000
+Reactome:Phosphorylation of Emi1,5,Reactome,0.4327,1.0000,158.0000,0.3033,1.0000,36.0000,0.2994,1.0000
+Reactome:SLBP independent Processing of Histone Pre-mRNAs,8,Reactome,0.7499,1.0000,183.0000,0.0414,0.3333,52.0000,0.2982,0.7143
+complexes (CORUM/hu.MAP):COP9 signalosome variant 1,7,complexes (CORUM/hu.MAP),0.2589,1.0000,224.0000,-0.1732,0.2000,51.0000,0.2930,0.6667
+complexes (CORUM/hu.MAP):MCC,4,complexes (CORUM/hu.MAP),-0.0438,1.0000,147.5000,0.1696,1.0000,61.5000,0.2739,1.0000
+complexes (CORUM/hu.MAP):SRm160/300 complex,5,complexes (CORUM/hu.MAP),0.5756,0.6667,173.0000,-0.3052,1.0000,78.0000,0.2722,
+complexes (CORUM/hu.MAP):NSL histone acetyltransferase,8,complexes (CORUM/hu.MAP),-0.0301,0.0000,74.5000,0.1049,0.5000,39.0000,0.2665,0.6000
+complexes (CORUM/hu.MAP):EIF3_complex,11,complexes (CORUM/hu.MAP),0.7093,1.0000,82.0000,0.5180,0.9091,62.0000,0.2664,0.6000
+complexes (CORUM/hu.MAP):PA700 complex,16,complexes (CORUM/hu.MAP),0.2252,0.9310,196.5000,0.1424,0.7619,32.0000,0.2634,0.9545
+"complexes (CORUM/hu.MAP):eIF3 complex (EIF3S6, EIF3S5, EIF3S4, EIF3S3, EIF3S6IP, EIF3S2, EIF3S9, EIF3S12,  EIF3S10, EIF3S8,  EIF3S1, EIF3S7)",10,complexes (CORUM/hu.MAP),0.7312,1.0000,74.5000,0.5160,1.0000,58.5000,0.2623,0.7143
+complexes (CORUM/hu.MAP):EIF2B1-EIF2B2-EIF2B3-EIF2B4-EIF2B5 complex,5,complexes (CORUM/hu.MAP),0.3976,1.0000,319.0000,0.4815,1.0000,104.0000,0.2583,1.0000
+Reactome:GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2,36,Reactome,0.1113,0.7034,106.0000,0.0777,0.6018,35.0000,0.2543,0.7297
+Reactome:GSK3B-mediated proteasomal degradation of PD-L1(CD274),37,Reactome,0.1127,0.7008,105.0000,-0.0025,0.5354,34.0000,0.2539,0.7339
+complexes (CORUM/hu.MAP):c-MYC-ATPase-helicase complex,4,complexes (CORUM/hu.MAP),0.6721,1.0000,142.5000,-0.4332,0.0000,53.0000,0.2514,1.0000
+Reactome:Negative regulation of NOTCH4 signaling,37,Reactome,0.1134,0.6788,107.0000,0.1108,0.6198,36.0000,0.2419,0.7273
+complexes (CORUM/hu.MAP):Gamma-tubulin complex,4,complexes (CORUM/hu.MAP),-0.2131,0.0000,57.0000,-0.6550,0.0000,99.0000,0.2377,
+complexes (CORUM/hu.MAP):EIF2B2-EIF2B3-EIF2B4-EIF2B5 complex,4,complexes (CORUM/hu.MAP),0.4407,1.0000,321.5000,0.6142,1.0000,110.0000,0.2333,1.0000
+complexes (CORUM/hu.MAP):20S proteasome,14,complexes (CORUM/hu.MAP),0.3603,0.9200,122.0000,0.0497,0.7222,39.0000,0.2321,1.0000
+complexes (CORUM/hu.MAP):PA28gamma-20S proteasome,14,complexes (CORUM/hu.MAP),0.3603,0.9200,122.0000,0.0497,0.7222,39.0000,0.2321,1.0000
+Reactome:Vif-mediated degradation of APOBEC3G,34,Reactome,0.1940,0.7368,106.0000,0.0988,0.6463,35.0000,0.2283,0.7273
+complexes (CORUM/hu.MAP):transcription factor IIIC multisubunit complex,5,complexes (CORUM/hu.MAP),0.0266,1.0000,132.0000,0.4636,0.6667,80.0000,0.2269,
+complexes (CORUM/hu.MAP):BRCA1-core RNA polymerase II complex,12,complexes (CORUM/hu.MAP),0.5759,1.0000,204.0000,0.0609,0.3333,23.5000,0.2258,0.6667
+complexes (CORUM/hu.MAP):5S-DNA-TFIIIA-TFIIIC2 subcomplex,6,complexes (CORUM/hu.MAP),0.0367,0.6667,130.5000,0.4490,0.6667,75.5000,0.2251,1.0000
+complexes (CORUM/hu.MAP):Mis12 centromere complex,5,complexes (CORUM/hu.MAP),0.2637,,82.0000,-0.3656,0.0000,51.0000,0.2161,0.5000
+WikiPathways:Cellular proteostasis,6,WikiPathways,-0.1706,0.5000,98.0000,0.2349,0.3333,53.5000,0.2127,0.5000
+complexes (CORUM/hu.MAP):Prefoldin co-chaperone,6,complexes (CORUM/hu.MAP),-0.1706,0.5000,98.0000,0.2349,0.3333,53.5000,0.2127,0.5000
+Reactome:Vpu mediated degradation of CD4,34,Reactome,0.1695,0.7232,106.0000,0.0825,0.6211,33.5000,0.2124,0.7143
+Reactome:Autodegradation of the E3 ubiquitin ligase COP1,33,Reactome,0.1709,0.7290,107.0000,0.0809,0.6500,34.0000,0.2104,0.7188
+Reactome:Regulation of activated PAK-2p34 by proteasome mediated degradation,33,Reactome,0.1709,0.7290,107.0000,0.0809,0.6500,34.0000,0.2104,0.7188
+Reactome:Ubiquitin-dependent degradation of Cyclin D,33,Reactome,0.1709,0.7290,107.0000,0.0809,0.6500,34.0000,0.2104,0.7188
+Reactome:Regulation of Apoptosis,34,Reactome,0.1745,0.7304,106.0000,-0.0590,0.5534,35.0000,0.2096,0.7200
+complexes (CORUM/hu.MAP):MCM,6,complexes (CORUM/hu.MAP),-0.0974,0.5000,112.5000,0.0821,1.0000,53.5000,0.2078,0.5000
+complexes (CORUM/hu.MAP):RNA polymerase II core complex,11,complexes (CORUM/hu.MAP),0.5657,1.0000,223.0000,0.0074,0.5714,25.0000,0.1946,0.6000
+Reactome:AUF1 (hnRNP D0) binds and destabilizes mRNA,35,Reactome,0.2207,0.7759,122.0000,0.0502,0.6667,36.0000,0.1938,0.7143
+complexes (CORUM/hu.MAP):TFIIIC containing-TOP1-SUB1 complex,6,complexes (CORUM/hu.MAP),0.0644,0.6667,130.5000,0.2831,0.6667,75.5000,0.1922,1.0000
+complexes (CORUM/hu.MAP):26S proteasome,21,complexes (CORUM/hu.MAP),0.1146,0.7955,151.0000,-0.0579,0.5000,36.0000,0.1878,0.9091
+"complexes (CORUM/hu.MAP):40S ribosomal subunit, cytoplasmic",31,complexes (CORUM/hu.MAP),0.3236,0.8673,178.0000,0.1270,0.7632,34.0000,0.1831,0.8395
+Reactome:NIK-->noncanonical NF-kB signaling,37,Reactome,0.0422,0.6190,107.0000,0.0285,0.5283,36.0000,0.1796,0.6875
+Reactome:SARS-CoV-1 modulates host translation machinery,33,Reactome,0.3050,0.8655,174.0000,0.1544,0.7927,35.0000,0.1776,0.7826
+complexes (CORUM/hu.MAP):DMAP1-associated complex,8,complexes (CORUM/hu.MAP),-0.1897,0.1667,90.0000,-0.2052,0.7500,55.5000,0.1768,0.6667
+"complexes (CORUM/hu.MAP):Ubiquitin E3 ligase (CSN1, CSN8, HRT1, SKP1, SKP2, CUL1, CUL2, CUL3)",8,complexes (CORUM/hu.MAP),-0.0615,0.4286,161.0000,0.4556,1.0000,73.5000,0.1745,1.0000
+complexes (CORUM/hu.MAP):RNA polymerase II (RNAPII),15,complexes (CORUM/hu.MAP),0.3224,1.0000,155.0000,-0.0430,0.5625,33.0000,0.1744,0.7500
+Reactome:Hh mutants are degraded by ERAD,35,Reactome,0.1245,0.6581,122.0000,0.0017,0.5204,34.0000,0.1649,0.6792
+complexes (CORUM/hu.MAP):PPP4C-PPP4R2-Gemin3-Gemin4 complex,4,complexes (CORUM/hu.MAP),0.0843,1.0000,142.5000,0.5477,1.0000,59.0000,0.1637,1.0000
+"complexes (CORUM/hu.MAP):Ubiquitin E3 ligase (SKP1A, SKP2, CUL1, RBX1)",4,complexes (CORUM/hu.MAP),0.4155,1.0000,134.0000,0.3918,1.0000,55.5000,0.1628,1.0000
+"complexes (CORUM/hu.MAP):Ubiquitin E3 ligase (SKP1A, SKP2, CUL1, CKS1B, RBX1)",4,complexes (CORUM/hu.MAP),0.4155,1.0000,134.0000,0.3918,1.0000,55.5000,0.1628,1.0000
+Reactome:Translesion synthesis by POLK,14,Reactome,0.0178,0.5789,121.5000,-0.0359,0.5000,65.0000,0.1616,0.6000
+Reactome:Translesion synthesis by POLI,14,Reactome,0.0178,0.5789,121.5000,-0.0359,0.5000,65.0000,0.1616,0.6000
+Reactome:Translesion synthesis by REV1,14,Reactome,0.0178,0.5789,121.5000,-0.0359,0.5000,65.0000,0.1616,0.6000
+complexes (CORUM/hu.MAP):20S methylosome-SmD complex,4,complexes (CORUM/hu.MAP),0.8565,1.0000,136.5000,0.3257,,63.0000,0.1536,1.0000
+Reactome:FBXL7 down-regulates AURKA during mitotic entry and in early mitosis,37,Reactome,0.0847,0.6179,105.0000,0.0567,0.6357,35.0000,0.1432,0.6667
+complexes (CORUM/hu.MAP):PA700-20S-PA28 complex,32,complexes (CORUM/hu.MAP),0.1583,0.6990,147.0000,-0.0016,0.5114,33.5000,0.1419,0.7143
+"complexes (CORUM/hu.MAP):SMN complex, U7 snRNA specific",6,complexes (CORUM/hu.MAP),0.7304,0.8333,183.0000,0.3617,1.0000,55.0000,0.1406,0.7500
+complexes (CORUM/hu.MAP):Rnase/Mrp complex,9,complexes (CORUM/hu.MAP),0.4605,0.6667,78.0000,-0.1905,0.2500,42.0000,0.1325,0.3333
+complexes (CORUM/hu.MAP):ORC 1-5 complex (origin recognition 1-5 complex),4,complexes (CORUM/hu.MAP),0.3399,1.0000,138.0000,-0.7107,0.0000,87.0000,0.1261,1.0000
+complexes (CORUM/hu.MAP):CDC5L core complex,5,complexes (CORUM/hu.MAP),0.5354,1.0000,112.0000,0.1306,1.0000,71.0000,0.1255,
+"complexes (CORUM/hu.MAP):28S ribosomal subunit, mitochondrial",24,complexes (CORUM/hu.MAP),0.0316,0.4737,119.5000,0.1987,0.7059,103.5000,0.1239,0.5909
+complexes (CORUM/hu.MAP):DNA polymerase alpha:primase complex,4,complexes (CORUM/hu.MAP),-0.0953,,205.5000,-0.1078,0.0000,44.0000,0.1143,0.5000
+complexes (CORUM/hu.MAP):SNAPc (small nuclear RNA-activating protein) complex,5,complexes (CORUM/hu.MAP),-0.2589,0.3333,102.0000,-0.1886,0.5000,49.0000,0.1114,0.0000
+complexes (CORUM/hu.MAP):CUL4B-DDB1-DTL-CSN complex,4,complexes (CORUM/hu.MAP),-0.0768,1.0000,156.5000,0.6884,1.0000,87.0000,0.1051,0.0000
+Reactome:SCF-beta-TrCP mediated degradation of Emi1,37,Reactome,0.1451,0.6885,115.0000,-0.0236,0.5524,33.0000,0.1035,0.6404
+Reactome:Negative Regulation of DNA Double Strand Break Response,37,Reactome,0.1207,0.6738,107.0000,-0.0071,0.4775,34.0000,0.1005,0.6486
+complexes (CORUM/hu.MAP):DNA synthesome core complex,9,complexes (CORUM/hu.MAP),0.2935,0.7143,156.0000,-0.1057,0.4286,53.0000,0.0972,1.0000
+complexes (CORUM/hu.MAP):LSm1-7 complex,6,complexes (CORUM/hu.MAP),0.6884,1.0000,171.0000,0.0875,0.6667,60.5000,0.0893,1.0000
+complexes (CORUM/hu.MAP):LSm2-8 complex,6,complexes (CORUM/hu.MAP),0.6884,1.0000,171.0000,0.0875,0.6667,60.5000,0.0893,1.0000
+complexes (CORUM/hu.MAP):KMN network,9,complexes (CORUM/hu.MAP),0.1438,0.5000,199.0000,-0.1285,0.3333,62.0000,0.0847,0.6667
+complexes (CORUM/hu.MAP):Toposome,6,complexes (CORUM/hu.MAP),0.6086,1.0000,121.0000,-0.3821,0.0000,39.5000,0.0847,1.0000
+Reactome:Unwinding of DNA,10,Reactome,0.3102,0.7500,112.5000,-0.0859,0.4286,53.0000,0.0836,0.5000
+complexes (CORUM/hu.MAP):SF3b complex,7,complexes (CORUM/hu.MAP),-0.2542,0.6000,231.0000,0.2705,1.0000,70.0000,0.0818,1.0000
+complexes (CORUM/hu.MAP):RC complex during S-phase of cell cycle,11,complexes (CORUM/hu.MAP),0.2206,0.5833,168.0000,-0.0011,0.2500,71.0000,0.0798,0.4444
+complexes (CORUM/hu.MAP):20S methylosome and RG-containing Sm protein complex,5,complexes (CORUM/hu.MAP),0.9043,1.0000,146.0000,0.1888,1.0000,56.0000,0.0769,1.0000
+Reactome:Lagging Strand Synthesis,17,Reactome,0.2195,0.8182,156.0000,0.0538,0.6250,56.0000,0.0669,0.7692
+complexes (CORUM/hu.MAP):TREX complex,7,complexes (CORUM/hu.MAP),0.1701,0.7500,132.0000,0.1575,0.6000,61.0000,0.0648,0.8000
+complexes (CORUM/hu.MAP):Ku-ORC complex,5,complexes (CORUM/hu.MAP),0.0159,0.5000,88.0000,0.3904,1.0000,58.0000,0.0585,1.0000
+Reactome:Processing of Intronless Pre-mRNAs,16,Reactome,0.0434,0.5714,66.5000,0.0343,0.4444,36.5000,0.0579,0.6667
+Reactome:Polymerase switching,13,Reactome,0.3055,0.8571,149.0000,-0.0636,0.5625,53.0000,0.0501,0.7143
+Reactome:Leading Strand Synthesis,13,Reactome,0.3055,0.8571,149.0000,-0.0636,0.5625,53.0000,0.0501,0.7143
+complexes (CORUM/hu.MAP):hTREX84 complex,6,complexes (CORUM/hu.MAP),0.0913,0.3333,124.0000,0.1843,1.0000,65.5000,0.0476,0.7500
+complexes (CORUM/hu.MAP):Nup 107-160 subcomplex,8,complexes (CORUM/hu.MAP),0.3107,0.8000,95.0000,0.3197,0.6000,91.5000,0.0460,0.5000
+complexes (CORUM/hu.MAP):TRAP-SMCC mediator complex,8,complexes (CORUM/hu.MAP),0.5363,1.0000,194.0000,-0.2289,0.4000,36.5000,0.0428,0.4000
+Reactome:RNA Polymerase III Transcription Initiation From Type 2 Promoter,23,Reactome,0.1230,0.6316,160.0000,-0.0131,0.4200,61.0000,0.0397,0.4848
+complexes (CORUM/hu.MAP):CPC,4,complexes (CORUM/hu.MAP),0.0785,1.0000,52.5000,-0.2388,,7.0000,0.0323,
+complexes (CORUM/hu.MAP):HT_DM_Cluster60,7,complexes (CORUM/hu.MAP),-0.0209,0.6000,123.0000,0.1418,1.0000,60.0000,0.0252,0.5000
+Reactome:Folding of actin by CCT/TriC,9,Reactome,0.9238,1.0000,152.0000,0.4296,0.7143,58.0000,0.0230,0.4000
+Reactome:Formation of the Early Elongation Complex,29,Reactome,0.3080,0.8143,140.0000,-0.0774,0.5132,49.0000,0.0198,0.5625
+Reactome:Formation of the HIV-1 Early Elongation Complex,29,Reactome,0.3080,0.8143,140.0000,-0.0774,0.5132,49.0000,0.0198,0.5625
+Reactome:DNA strand elongation,27,Reactome,0.2069,0.7586,141.0000,0.0167,0.4000,56.0000,0.0185,0.4444
+Reactome:Abortive elongation of HIV-1 transcript in the absence of Tat,21,Reactome,0.0893,0.8125,155.0000,0.0396,0.5161,39.0000,0.0167,0.4194
+complexes (CORUM/hu.MAP):Splicing-associated factors complex,4,complexes (CORUM/hu.MAP),0.6785,1.0000,155.5000,0.2296,1.0000,45.0000,0.0074,1.0000
+complexes (CORUM/hu.MAP):PPP2R1A-PPP2R1B-PPP2CA-PPME1-EIF4A1 complex,4,complexes (CORUM/hu.MAP),0.2195,1.0000,203.0000,0.1737,0.5000,138.0000,0.0033,0.0000
+Reactome:RNA Pol II CTD phosphorylation and interaction with CE during HIV infection,24,Reactome,0.3110,0.6949,136.0000,0.0169,0.5122,47.5000,-0.0026,0.3243
+Reactome:RNA Pol II CTD phosphorylation and interaction with CE,24,Reactome,0.3110,0.6949,136.0000,0.0169,0.5122,47.5000,-0.0026,0.3243
+Reactome:Activation of the pre-replicative complex,26,Reactome,0.0883,0.5714,143.5000,0.0014,0.5370,58.0000,-0.0063,0.4000
+complexes (CORUM/hu.MAP):BARD1-BRCA1-CSTF complex,4,complexes (CORUM/hu.MAP),0.7756,1.0000,122.0000,0.6548,1.0000,44.0000,-0.0064,
+complexes (CORUM/hu.MAP):DNA synthesome complex (13 subunits),12,complexes (CORUM/hu.MAP),0.1740,0.5833,152.5000,-0.0277,0.5556,50.5000,-0.0086,0.5556
+complexes (CORUM/hu.MAP):COG1-COG8-COG2-COG3-COG4 subcomplex,5,complexes (CORUM/hu.MAP),-0.1119,0.6667,56.0000,-0.0322,1.0000,40.0000,-0.0164,1.0000
+Reactome:RNA Polymerase III Transcription Initiation From Type 1 Promoter,24,Reactome,0.1190,0.6167,155.5000,0.0129,0.4259,56.5000,-0.0211,0.4286
+WikiPathways:Eukaryotic transcription initiation,35,WikiPathways,0.1668,0.6847,118.0000,0.0312,0.5096,47.0000,-0.0223,0.4861
+WikiPathways:DNA replication,37,WikiPathways,0.0462,0.5727,124.0000,0.0140,0.4924,58.0000,-0.0259,0.3797
+complexes (CORUM/hu.MAP):BRCA1-RNA polymerase II complex,25,complexes (CORUM/hu.MAP),0.2328,0.7015,151.0000,0.0964,0.5250,39.0000,-0.0396,0.3654
+Reactome:Removal of the Flap Intermediate,12,Reactome,0.2275,0.7692,194.5000,-0.0126,0.5385,54.5000,-0.0423,0.5556
+Reactome:Processive synthesis on the lagging strand,12,Reactome,0.2275,0.7692,194.5000,-0.0126,0.5385,54.5000,-0.0423,0.5556
+Reactome:Activation of ATR in response to replication stress,28,Reactome,0.1025,0.6852,130.0000,-0.0775,0.4605,60.5000,-0.0516,0.4681
+complexes (CORUM/hu.MAP):DNA synthesome complex (17 subunits),14,complexes (CORUM/hu.MAP),0.1506,0.6667,152.5000,-0.0402,0.4286,48.0000,-0.0594,0.5000
+complexes (CORUM/hu.MAP):Condensin II,5,complexes (CORUM/hu.MAP),-0.1947,0.0000,134.0000,0.3777,1.0000,64.0000,-0.0617,1.0000
+Reactome:RNA Polymerase III Transcription Initiation,29,Reactome,-0.2941,0.5109,132.0000,-0.0260,0.4459,52.0000,-0.0629,0.4493
+Reactome:mRNA Capping,26,Reactome,0.3917,0.7879,136.0000,0.0148,0.6383,42.5000,-0.0678,0.3333
+complexes (CORUM/hu.MAP):PCNA-DNA polymerase delta complex,4,complexes (CORUM/hu.MAP),0.5204,1.0000,105.0000,0.5733,1.0000,74.0000,-0.0744,0.0000
+complexes (CORUM/hu.MAP):CHTF18-RFC2-5 complex,5,complexes (CORUM/hu.MAP),0.3943,0.5000,97.0000,-0.2017,1.0000,61.0000,-0.0745,0.5000
+complexes (CORUM/hu.MAP):RC complex (Replication competent complex),9,complexes (CORUM/hu.MAP),0.3897,1.0000,111.0000,-0.0304,0.5000,53.0000,-0.0778,0.0000
+complexes (CORUM/hu.MAP):TFIIH transcription factor complex,8,complexes (CORUM/hu.MAP),0.4562,1.0000,116.0000,0.0538,0.6667,62.0000,-0.0786,0.5000
+complexes (CORUM/hu.MAP):DNA replication factor C complex,6,complexes (CORUM/hu.MAP),0.4006,0.7500,121.5000,0.0829,0.6667,56.0000,-0.0816,0.0000
+complexes (CORUM/hu.MAP):RNA polymerase II holoenzyme complex,23,complexes (CORUM/hu.MAP),0.2807,0.7222,155.0000,0.0234,0.4412,47.0000,-0.0854,0.3864
+complexes (CORUM/hu.MAP):BLM complex II,5,complexes (CORUM/hu.MAP),0.1793,1.0000,208.0000,-0.1313,0.5000,71.0000,-0.0885,
+complexes (CORUM/hu.MAP):Exosome,10,complexes (CORUM/hu.MAP),0.4188,0.8000,84.5000,-0.1363,0.5000,47.0000,-0.0971,0.2500
+complexes (CORUM/hu.MAP):5S-DNA-TFIIIA-TFIIIC2-TFIIIB subcomplex,9,complexes (CORUM/hu.MAP),-0.0389,0.4286,151.0000,0.0676,0.3636,71.0000,-0.1048,0.2000
+complexes (CORUM/hu.MAP):PCNA-CHL12-RFC2-5 complex,6,complexes (CORUM/hu.MAP),0.2061,0.5000,104.0000,-0.0217,0.5000,58.5000,-0.1110,0.5000
+complexes (CORUM/hu.MAP):pre-mRNA cleavage and polyadenylation specificity factor complex,7,complexes (CORUM/hu.MAP),0.4581,1.0000,59.0000,-0.0208,0.5000,34.0000,-0.1134,0.3333
+WikiPathways:ATR signaling,7,WikiPathways,-0.1121,0.6667,208.0000,0.2189,1.0000,75.0000,-0.1138,0.5000
+complexes (CORUM/hu.MAP):THO complex,5,complexes (CORUM/hu.MAP),0.3682,0.5000,116.0000,-0.5740,0.0000,61.0000,-0.1273,0.7500
+complexes (CORUM/hu.MAP):RC complex during G2/M-phase of cell cycle,12,complexes (CORUM/hu.MAP),0.4058,0.9333,188.0000,0.1748,0.5714,73.0000,-0.1327,0.4000
+complexes (CORUM/hu.MAP):CPSF complex,5,complexes (CORUM/hu.MAP),0.3922,1.0000,50.0000,0.1546,0.3333,32.0000,-0.1392,0.3333
+complexes (CORUM/hu.MAP):Ndc80 complex,4,complexes (CORUM/hu.MAP),0.3980,,206.5000,-0.8657,0.0000,84.5000,-0.1439,0.0000
+complexes (CORUM/hu.MAP):TRiC,8,complexes (CORUM/hu.MAP),0.6125,1.0000,141.5000,0.4040,0.6000,57.0000,-0.1504,0.5000
+"complexes (CORUM/hu.MAP):CCT complex (chaperonin containing TCP1 complex), testis specific",8,complexes (CORUM/hu.MAP),0.6125,1.0000,141.5000,0.4040,0.6000,57.0000,-0.1504,0.5000
+complexes (CORUM/hu.MAP):TFIIH transcription factor core complex,5,complexes (CORUM/hu.MAP),0.4218,1.0000,156.0000,-0.1645,1.0000,49.0000,-0.1656,0.0000
+complexes (CORUM/hu.MAP):ORC,5,complexes (CORUM/hu.MAP),-0.4179,0.0000,95.0000,0.2829,1.0000,58.0000,-0.1762,0.0000
+complexes (CORUM/hu.MAP):Condensin I-PARP-1-XRCC1 complex,6,complexes (CORUM/hu.MAP),-0.0204,0.6000,106.5000,0.4147,0.7500,82.5000,-0.1787,0.2500
+"complexes (CORUM/hu.MAP):Polyadenylation complex (CSTF1, CSTF2, CSTF3, SYMPK CPSF1, CPSF2, CPSF3)",6,complexes (CORUM/hu.MAP),0.3148,0.6667,77.5000,0.1828,0.5000,68.0000,-0.1807,0.2500
+complexes (CORUM/hu.MAP):RF-C complex,5,complexes (CORUM/hu.MAP),0.2367,1.0000,111.0000,-0.1520,1.0000,56.0000,-0.1885,0.5000
+complexes (CORUM/hu.MAP):DDX27-PeBoW complex,4,complexes (CORUM/hu.MAP),0.6437,1.0000,139.0000,-0.1427,0.0000,39.5000,-0.1902,0.0000
+"complexes (CORUM/hu.MAP):Transcription initiation factor complex (TAF1, TAF5, TAF11, TAF12, TBP)",4,complexes (CORUM/hu.MAP),0.9351,1.0000,82.0000,0.1447,1.0000,18.0000,-0.2064,0.0000
+complexes (CORUM/hu.MAP):18S U11/U12 snRNP,22,complexes (CORUM/hu.MAP),0.0924,0.6111,157.5000,0.0010,0.4583,55.5000,-0.2477,0.3871
+complexes (CORUM/hu.MAP):9-1-1-RAD17-RFC complex,6,complexes (CORUM/hu.MAP),0.0621,0.7500,120.0000,-0.0335,0.7500,60.0000,-0.2540,0.6667
+complexes (CORUM/hu.MAP):Condensin I,5,complexes (CORUM/hu.MAP),0.0779,1.0000,79.0000,0.3182,1.0000,82.0000,-0.2832,0.0000
+complexes (CORUM/hu.MAP):RAD17-RFC complex,5,complexes (CORUM/hu.MAP),0.1480,1.0000,111.0000,-0.0429,1.0000,59.0000,-0.3319,0.0000
+complexes (CORUM/hu.MAP):RFC2-5 subcomplex,4,complexes (CORUM/hu.MAP),0.4018,1.0000,104.0000,-0.3542,1.0000,52.5000,-0.4237,0.0000
+complexes (CORUM/hu.MAP):PCNA-RFC2-5 complex,5,complexes (CORUM/hu.MAP),0.4139,1.0000,111.0000,0.0148,0.5000,56.0000,-0.4308,0.0000
+complexes (CORUM/hu.MAP):tRNA splicing endonuclease,4,complexes (CORUM/hu.MAP),0.6434,1.0000,116.0000,-0.1721,,80.0000,-0.6855,0.0000

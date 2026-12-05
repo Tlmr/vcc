@@ -1,0 +1,29 @@
+{
+ "self_gene": {
+  "n": 1748,
+  "true_log2fc_median": -1.7144,
+  "true_log2fc_q25": -2.2284,
+  "true_log2fc_q75": -1.2084,
+  "predicted_median": -0.0065,
+  "frac_true_below_-0.5": 0.96,
+  "corr_true_vs_control_expression": -0.4811
+ },
+ "complex": {
+  "perturbations_with_partners": 996,
+  "median_partners": 12.0,
+  "true_mean_abs_lfc_partners": 0.1662,
+  "true_mean_abs_lfc_all_genes": 0.1742,
+  "true_enrichment": 0.954,
+  "pred_mean_abs_partners": 0.0687,
+  "pred_mean_abs_all_genes": 0.0589,
+  "pred_enrichment": 1.167
+ },
+ "effect": {
+  "de_overlap_at_100_before": 0.1801,
+  "de_overlap_at_100_after_self": 0.1886,
+  "sign_agreement_top100_before": 0.712,
+  "sign_agreement_top100_after_self": 0.7164,
+  "mae_before": 0.15934,
+  "mae_after_self": 0.1592
+ }
+}

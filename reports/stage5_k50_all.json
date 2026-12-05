@@ -1,0 +1,69 @@
+{
+ "k": 50,
+ "rows": [
+  {
+   "line": "K562_essential",
+   "setting": "within-line, features",
+   "coef_r": 0.45685294397818466,
+   "pdisc": 0.18324974228458332,
+   "col_corr": 0.3873000521193013,
+   "first": 0.016018306636155607
+  },
+  {
+   "line": "K562_essential",
+   "setting": "within-line, degree-shuffled null",
+   "coef_r": 8.944861281470352e-05,
+   "pdisc": 0.4931526945833262,
+   "col_corr": 0.020468430710854957,
+   "first": 0.0005720823798627002
+  },
+  {
+   "line": "K562_essential",
+   "setting": "within-line, mean baseline",
+   "coef_r": NaN,
+   "pdisc": 0.5,
+   "col_corr": -0.0868931608326844,
+   "first": 0.0005720823798627002
+  },
+  {
+   "line": "RPE1",
+   "setting": "within-line, features",
+   "coef_r": 0.44703402943757353,
+   "pdisc": 0.22826063716057304,
+   "col_corr": 0.4266763409450474,
+   "first": 0.01987179487179487
+  },
+  {
+   "line": "RPE1",
+   "setting": "within-line, degree-shuffled null",
+   "coef_r": 0.010521848263559761,
+   "pdisc": 0.4734527392641568,
+   "col_corr": 0.056758567732753326,
+   "first": 0.001282051282051282
+  },
+  {
+   "line": "RPE1",
+   "setting": "within-line, mean baseline",
+   "coef_r": NaN,
+   "pdisc": 0.5,
+   "col_corr": -0.09484765562827363,
+   "first": 0.000641025641025641
+  },
+  {
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line, held-out genes",
+   "coef_r": 0.15243754853414562,
+   "pdisc": 0.3216864539470684,
+   "col_corr": 0.13153603191881044,
+   "first": 0.012728719172633254
+  },
+  {
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line, mean baseline",
+   "coef_r": NaN,
+   "pdisc": 0.5,
+   "col_corr": -0.03167179408038844,
+   "first": 0.0007955449482895784
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "tag": "gwps",
+  "perturbed_genes": 9787,
+  "genes": 8248,
+  "ntc_rows": 585,
+  "median_abs_logfc": 0.1016,
+  "rms_logfc": 0.1938,
+  "covers_challenge_targets": 269
+ },
+ {
+  "tag": "rpe1",
+  "perturbed_genes": 2203,
+  "genes": 8749,
+  "ntc_rows": 130,
+  "median_abs_logfc": 0.1998,
+  "rms_logfc": 0.409,
+  "covers_challenge_targets": 0
+ },
+ {
+  "tag": "k562e",
+  "perturbed_genes": 2021,
+  "genes": 8563,
+  "ntc_rows": 109,
+  "median_abs_logfc": 0.1424,
+  "rms_logfc": 0.2701,
+  "covers_challenge_targets": 0
+ }
+]

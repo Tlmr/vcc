@@ -1,0 +1,216 @@
+{
+ "norm_features": [
+  {
+   "features": "all",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.4189,
+   "n_features": 11229
+  },
+  {
+   "features": "all",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": -0.1062,
+   "n_features": 11229
+  },
+  {
+   "features": "all",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.2828,
+   "n_features": 11229
+  },
+  {
+   "features": "curated",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.3951,
+   "n_features": 11074
+  },
+  {
+   "features": "curated",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": -0.0785,
+   "n_features": 11074
+  },
+  {
+   "features": "curated",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.2733,
+   "n_features": 11074
+  },
+  {
+   "features": "scalar",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.279,
+   "n_features": 3
+  },
+  {
+   "features": "scalar",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": 0.4295,
+   "n_features": 3
+  },
+  {
+   "features": "scalar",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.4332,
+   "n_features": 3
+  },
+  {
+   "features": "network",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.1505,
+   "n_features": 153
+  },
+  {
+   "features": "network",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": 0.1628,
+   "n_features": 153
+  },
+  {
+   "features": "network",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.0383,
+   "n_features": 153
+  },
+  {
+   "features": "depmap",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.4594,
+   "n_features": 8
+  },
+  {
+   "features": "depmap",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": 0.5374,
+   "n_features": 8
+  },
+  {
+   "features": "depmap",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.5099,
+   "n_features": 8
+  },
+  {
+   "features": "scalar+depmap",
+   "line": "K562_essential",
+   "setting": "within-line",
+   "log_norm_r": 0.4504,
+   "n_features": 8
+  },
+  {
+   "features": "scalar+depmap",
+   "line": "RPE1",
+   "setting": "within-line",
+   "log_norm_r": 0.5412,
+   "n_features": 8
+  },
+  {
+   "features": "scalar+depmap",
+   "line": "K562_essential -> RPE1",
+   "setting": "cross-line",
+   "log_norm_r": 0.5099,
+   "n_features": 8
+  }
+ ],
+ "calibration": [
+  {
+   "case": "K562 within-line",
+   "scaling": "as predicted",
+   "l1": 0.3704,
+   "l2": 0.3558,
+   "z-cosine": 0.2185
+  },
+  {
+   "case": "K562 within-line",
+   "scaling": "profile magnitude",
+   "l1": 0.291,
+   "l2": 0.2613,
+   "z-cosine": 0.2185
+  },
+  {
+   "case": "K562 within-line",
+   "scaling": "per-gene scale (LOO)",
+   "l1": 0.366,
+   "l2": 0.35,
+   "z-cosine": 0.2183
+  },
+  {
+   "case": "K562 within-line",
+   "scaling": "per-gene scale + profile magnitude",
+   "l1": 0.2922,
+   "l2": 0.2616,
+   "z-cosine": 0.2183
+  },
+  {
+   "case": "RPE1 within-line",
+   "scaling": "as predicted",
+   "l1": 0.3915,
+   "l2": 0.3666,
+   "z-cosine": 0.2594
+  },
+  {
+   "case": "RPE1 within-line",
+   "scaling": "profile magnitude",
+   "l1": 0.3044,
+   "l2": 0.2795,
+   "z-cosine": 0.2594
+  },
+  {
+   "case": "RPE1 within-line",
+   "scaling": "per-gene scale (LOO)",
+   "l1": 0.3849,
+   "l2": 0.3587,
+   "z-cosine": 0.2586
+  },
+  {
+   "case": "RPE1 within-line",
+   "scaling": "per-gene scale + profile magnitude",
+   "l1": 0.3061,
+   "l2": 0.279,
+   "z-cosine": 0.2586
+  },
+  {
+   "case": "cross-line",
+   "scaling": "as predicted",
+   "l1": 0.4803,
+   "l2": 0.48,
+   "z-cosine": 0.3579
+  },
+  {
+   "case": "cross-line",
+   "scaling": "profile magnitude",
+   "l1": 0.4541,
+   "l2": 0.4524,
+   "z-cosine": 0.3579
+  },
+  {
+   "case": "cross-line",
+   "scaling": "per-gene scale (LOO)",
+   "l1": 0.4866,
+   "l2": 0.4826,
+   "z-cosine": 0.345
+  },
+  {
+   "case": "cross-line",
+   "scaling": "per-gene scale + profile magnitude",
+   "l1": 0.4581,
+   "l2": 0.4385,
+   "z-cosine": 0.345
+  }
+ ]
+}

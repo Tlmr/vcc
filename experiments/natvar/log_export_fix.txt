@@ -1,0 +1,4 @@
+  residualize: OFF (the ablation that carries the signal)
+jurkat: 12013 control cells, 2163/2163 targets estimated
+  log2FC: RMS 0.0831, |lfc|>0.5 in 0.51% of entries
+wrote data/proc/bulk_profiles_natvarJnr.npz

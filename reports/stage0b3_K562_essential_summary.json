@@ -1,0 +1,153 @@
+{
+ "line": "K562_essential",
+ "n_perturbations": 2057,
+ "n_genes": 8562,
+ "pseudocount_cp10k": 0.1,
+ "snr_keep_threshold": 2.0,
+ "noise_power_law": [
+  {
+   "stratum": "G1",
+   "a": 1.9056677761271967,
+   "b": -0.4796471507440904,
+   "max_rel_err": 0.04206577579946069,
+   "noise_at_20": 0.452909947976898,
+   "noise_at_80": 0.2329354030455955
+  },
+  {
+   "stratum": "S",
+   "a": 1.8214726054891959,
+   "b": -0.5025398724349003,
+   "max_rel_err": 0.027915558965953324,
+   "noise_at_20": 0.4042064095436994,
+   "noise_at_80": 0.20139284851808828
+  },
+  {
+   "stratum": "G2M",
+   "a": 1.6572635234739101,
+   "b": -0.49545401767594194,
+   "max_rel_err": 0.025779533143645783,
+   "noise_at_20": 0.37565660836093917,
+   "noise_at_80": 0.18901574898772897
+  },
+  {
+   "stratum": "cycling (S+G2M)",
+   "a": 1.7690856490753564,
+   "b": -0.5061536414924618,
+   "max_rel_err": 0.0169776061320156,
+   "noise_at_20": 0.38835400607941506,
+   "noise_at_80": 0.19252757137480245
+  },
+  {
+   "stratum": "unstratified",
+   "a": 1.8043839011452307,
+   "b": -0.5063549076439077,
+   "max_rel_err": 0.01641694011697692,
+   "noise_at_20": 0.3958640106369823,
+   "noise_at_80": 0.19619592780744421
+  }
+ ],
+ "gate_0b": [
+  {
+   "scheme": "phase3",
+   "stratum": "G1",
+   "median_cells": 23.0,
+   "median_signal_rms_log2fc": 0.38739389181137085,
+   "noise_at_median_cells": 0.4235437853232875,
+   "n_swamp": 27.701743418063984,
+   "gate_pass": false,
+   "perturbations_snr_ge_2": 60,
+   "perturbations_snr_ge_1": 1269,
+   "median_snr": 1.0393085366519952,
+   "depth_variance_removed": 0.03141047156842802
+  },
+  {
+   "scheme": "phase3",
+   "stratum": "S",
+   "median_cells": 50.0,
+   "median_signal_rms_log2fc": 0.268024206161499,
+   "noise_at_median_cells": 0.25504832440926767,
+   "n_swamp": 45.29859824074594,
+   "gate_pass": true,
+   "perturbations_snr_ge_2": 32,
+   "perturbations_snr_ge_1": 1399,
+   "median_snr": 1.038960356297547,
+   "depth_variance_removed": 0.011058091931144154
+  },
+  {
+   "scheme": "phase3",
+   "stratum": "G2M",
+   "median_cells": 47.0,
+   "median_signal_rms_log2fc": 0.2636728286743164,
+   "noise_at_median_cells": 0.24600502027964968,
+   "n_swamp": 40.86036953695645,
+   "gate_pass": true,
+   "perturbations_snr_ge_2": 73,
+   "perturbations_snr_ge_1": 1453,
+   "median_snr": 1.0508272283500266,
+   "depth_variance_removed": 0.022522193500533194
+  },
+  {
+   "scheme": "cycle2",
+   "stratum": "G1",
+   "median_cells": 23.0,
+   "median_signal_rms_log2fc": 0.38739389181137085,
+   "noise_at_median_cells": 0.4235437853232875,
+   "n_swamp": 27.701743418063984,
+   "gate_pass": false,
+   "perturbations_snr_ge_2": 60,
+   "perturbations_snr_ge_1": 1269,
+   "median_snr": 1.0393085366519952,
+   "depth_variance_removed": 0.03141047156842802
+  },
+  {
+   "scheme": "cycle2",
+   "stratum": "cycling (S+G2M)",
+   "median_cells": 98.0,
+   "median_signal_rms_log2fc": 0.21076926589012146,
+   "noise_at_median_cells": 0.17373308448026373,
+   "n_swamp": 66.89863042960498,
+   "gate_pass": true,
+   "perturbations_snr_ge_2": 152,
+   "perturbations_snr_ge_1": 1729,
+   "median_snr": 1.107561237337484,
+   "depth_variance_removed": 0.02211724139366511
+  },
+  {
+   "scheme": "none",
+   "stratum": "unstratified",
+   "median_cells": 121.0,
+   "median_signal_rms_log2fc": 0.20345187187194824,
+   "noise_at_median_cells": 0.1591110529585612,
+   "n_swamp": 74.46333312988281,
+   "gate_pass": true,
+   "perturbations_snr_ge_2": 260,
+   "perturbations_snr_ge_1": 1788,
+   "median_snr": 1.144562672215273,
+   "depth_variance_removed": NaN
+  }
+ ],
+ "chosen_scheme": "none: GATE 0b passes for [phase3/S, phase3/G2M, cycle2/cycling (S+G2M)] and fails for [phase3/G1, cycle2/G1]; the unstratified target with the compositional term subtracted is carried as primary either way, because no stratum beats it on perturbations retained at SNR >= 2",
+ "composition_correction": {
+  "median_signal_before": 0.20345187187194824,
+  "median_signal_after": 0.20298141241073608,
+  "median_comp_noise_injected": 0.009132584767659805,
+  "median_floor": 0.15779572529593971,
+  "median_snr_before": 1.144562672215273,
+  "median_snr_after": 1.1389014781722546,
+  "perturbations_snr_ge_2_before": 260,
+  "perturbations_snr_ge_2_after": 251,
+  "spearman_tv_vs_signal_before": 0.6229256757973761,
+  "spearman_tv_vs_signal_after": 0.61472939982637
+ },
+ "per_gene_detection": {
+  "per_gene_floor_reference_cells": 80.0,
+  "null_genes_past_2sd_measured": 393.0,
+  "median_genes_detected_above_null": 422.0,
+  "median_genes_detected": 815.0,
+  "median_genes_detected_top_decile": 2249.0,
+  "median_genes_detected_after_correction": 806.0,
+  "perturbations_above_null": 1860,
+  "perturbations_2x_null": 1040,
+  "n_powered_perturbations": 2021
+ }
+}

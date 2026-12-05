@@ -1,0 +1,13 @@
+{
+ "n_modules": 170,
+ "median_module_size": 7.0,
+ "within_K562_r_median": 0.2523676021478846,
+ "within_RPE1_r_median": 0.0642492627458121,
+ "cross_line_r_median": 0.12927743091148935,
+ "within_K562_sign_median": 0.8133928571428571,
+ "within_RPE1_sign_median": 0.6210526315789474,
+ "cross_line_sign_median": 0.6792452830188679,
+ "frac_modules_within_K562_r_above_0.3": 0.4764705882352941,
+ "frac_modules_cross_r_above_0.3": 0.18823529411764706,
+ "cross_over_within_ceiling": 0.8166174657492987
+}

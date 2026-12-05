@@ -1,0 +1,80 @@
+{
+ "line": "K562_essential",
+ "n_cells": 310385,
+ "n_genes": 8563,
+ "n_expressed_genes": 8562,
+ "n_ntc_cells": 10691,
+ "n_perturbations": 2057,
+ "n_perturbations_ge_min_cells": 2021,
+ "median_cells_per_perturbation": 121.0,
+ "ntc_phase_fractions": {
+  "G1": 0.162,
+  "S": 0.4353,
+  "G2M": 0.4027
+ },
+ "ntc_gem_group_tv_to_global_median": 0.040856144781428794,
+ "ntc_gem_group_tv_to_global_max": 0.0892423114992803,
+ "tv_quantiles_ok": {
+  "0.1": 0.02488513662152586,
+  "0.25": 0.041956419094561756,
+  "0.5": 0.07419130747890787,
+  "0.75": 0.12340170925709756,
+  "0.9": 0.18733503544441396,
+  "0.99": 0.31586913088363
+ },
+ "null_tv_median_ok": 0.048809713670584426,
+ "excess_tv_quantiles_ok": {
+  "0.25": -0.0075378267022245815,
+  "0.5": 0.022289034384696538,
+  "0.75": 0.07062390879507448,
+  "0.9": 0.1379032982471253
+ },
+ "frac_perturbations_shift_p<0.01": 0.24146462147451755,
+ "frac_perturbations_shift_p<0.001": 0.24146462147451755,
+ "frac_perturbations_tv>0.05": 0.6808510638297872,
+ "frac_perturbations_tv>0.10": 0.34933201385452745,
+ "spearman_tv_vs_de_norm": [
+  0.622924540437752,
+  1.4290369146578228e-217,
+  2021
+ ],
+ "spearman_excess_tv_vs_de_norm": [
+  0.43446407834812945,
+  7.893000530326778e-94,
+  2021
+ ],
+ "spearman_tv_vs_de_norm_pseudobulk_stage0": [
+  0.5489328411438261,
+  4.1264951529977867e-159,
+  2017
+ ],
+ "spearman_tv_vs_n_cells": [
+  -0.13512844029552565,
+  1.0673061192820467e-09,
+  2021
+ ],
+ "spearman_de_norm_vs_n_cells": [
+  -0.5014808182897403,
+  3.5892538472331526e-129,
+  2021
+ ],
+ "comp_share_quantiles_ok": {
+  "0.25": 0.0386179428437524,
+  "0.5": 0.062465389533015815,
+  "0.75": 0.08861000411042669,
+  "0.9": 0.11672498988301797
+ },
+ "comp_share_median_top_decile_de": 0.08098782287964629,
+ "comp_r2_median_ok": 0.005873994088023804,
+ "comp_r2_median_top_decile_de": 0.022823513116997485,
+ "comp_cos_median_ok": 0.0747790560011355,
+ "comp_cos_median_top_decile_de": 0.1510745283527257,
+ "signature_genes_missing": {
+  "S": [],
+  "G2M": [
+   "UBE2C",
+   "FAM64A",
+   "GAS2L3"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "A": {
+  "n_cells": 18400,
+  "prolif_cp10k": 8.542,
+  "p53_targets_cp10k": 0.356,
+  "TP53_cp10k": 0.221
+ },
+ "B": {
+  "n_cells": 18400,
+  "prolif_cp10k": 3.791,
+  "p53_targets_cp10k": 0.84,
+  "TP53_cp10k": 4.182
+ },
+ "C": {
+  "n_cells": 18400,
+  "prolif_cp10k": 3.355,
+  "p53_targets_cp10k": 0.648,
+  "TP53_cp10k": 2.383
+ }
+}

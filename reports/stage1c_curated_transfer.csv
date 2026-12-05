@@ -1,0 +1,12 @@
+basis,n_sets,within_coef,cross_coef,cross_over_ceiling
+Reactome,1639,0.5075,0.2449,0.4825
+KEGG,337,0.5964,0.2541,0.4261
+WikiPathways,700,0.5570,0.2548,0.4575
+complexes (CORUM/hu.MAP),449,0.4334,0.2131,0.4917
+MSigDB Hallmark,50,0.7268,0.2944,0.4051
+MSigDB C2:CGP (perturbation signatures),2874,0.4792,0.2546,0.5314
+MSigDB C2:CP (canonical pathways),2998,0.5170,0.2471,0.4779
+MSigDB C3:TFT (TF targets),1064,0.5655,0.2952,0.5220
+MSigDB C5:GO-BP,4745,0.5214,0.3003,0.5759
+MSigDB C5:GO-CC,758,0.5013,0.2451,0.4890
+MSigDB C6 (oncogenic),180,0.5793,0.2367,0.4086

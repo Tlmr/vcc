@@ -1,0 +1,42 @@
+# Overnight submissions
+Sun Sep 20 01:28:37 UTC 2026
+
+## slot 1
+  status: launching
+  status: scoring
+  status: published
+  entry:    nkrlKJzvYUjJuAatU5Gw
+  model:    gwps-lookup
+  status:   published
+  submitted:2026-09-20T00:08:40.994792Z
+  Rank:                            390
+  Overall:                         0.09481239476253678
+  Perturbation discrimination pds: 0.39417961883857006
+  Expression accuracy mse:         0
+  DE log-FC accuracy nmae:         0.06303883213448558
+  DE direction fidelity fid:       -0.021122968563003053
+  DE direction reach reach:        0.14462621228752096
+  DE significance overlap jac:     -0.01184732612235287
+  Partition:                       val
+  Panel:                           vcc2026-val-1
+  Anchor set:                      vcc2026-valA-r4+vcc2026-valB-r4+vcc2026-valC-r4
+
+## slot 2
+  status: launching
+  status: scoring
+  status: published
+  entry:    7utiBHdWLexyajsTDVMQ
+  model:    gwps-lookup-x2
+  status:   published
+  submitted:2026-09-20T00:48:49.596540Z
+  Rank:                            474
+  Overall:                         0.07050976815131167
+  Perturbation discrimination pds: 0.4416192770025023
+  Expression accuracy mse:         0
+  DE log-FC accuracy nmae:         -0.14217425928947933
+  DE direction fidelity fid:       -0.018307949333055667
+  DE direction reach reach:        0.1492203546664751
+  DE significance overlap jac:     -0.007298814138572435
+  Partition:                       val
+  Panel:                           vcc2026-val-1
+  Anchor set:                      vcc2026-valA-r4+vcc2026-valB-r4+vcc2026-valC-r4

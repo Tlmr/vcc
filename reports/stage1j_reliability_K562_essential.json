@@ -1,0 +1,24 @@
+{
+ "line": "K562_essential",
+ "n_perturbations_scored": 1922,
+ "median_cells_per_half": 52.0,
+ "r_half_quantiles": {
+  "0.1": 0.0101,
+  "0.25": 0.032,
+  "0.5": 0.1188,
+  "0.75": 0.3154,
+  "0.9": 0.6021
+ },
+ "r_full_spearman_brown_median": 0.21236936460125372,
+ "r_half_median_top_response_decile": 0.16159336692485954,
+ "r_full_median_top_response_decile": 0.2782227227241847,
+ "frac_r_half_above_0.3": 0.2627471383975026,
+ "frac_r_half_above_0.5": 0.14672216441207075,
+ "top_genes_selected_per_perturbation": 200,
+ "r_half_top_genes_median": 0.3078052991558513,
+ "r_full_top_genes_median": 0.47072037068953354,
+ "pdisc_replicate_ceiling": 0.09195100323333592,
+ "frac_replicate_ranked_first": 0.17117585848074923,
+ "sign_agreement_top50_median": 0.66,
+ "frac_sign_agreement_top50_above_0.8": 0.281477627471384
+}

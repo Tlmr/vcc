@@ -1,0 +1,13 @@
+controls: 12013 cells x 8882 genes
+  residualize: OFF
+  training genes: 1096
+  usable: 1096 genes
+
+[noresid_fix] Pearson on the top-200 DE genes, 1096 genes
+      natvar_raw  natvar_cal  baseline_mean   combo
+mean      0.0970      0.0970         0.3806  0.3751
+50%       0.0908      0.0908         0.4304  0.4344
+  MAE over all genes: zero 0.0387  natvar_cal 0.0386  mean-delta 0.0377
+  median best alpha 0.20 -> r 0.4619
+  natvar_cal vs control expression: rho 0.266 | vs the binned spread sxx: rho 0.206 | vs the non-zero fraction: rho 0.268
+FIX_DONE

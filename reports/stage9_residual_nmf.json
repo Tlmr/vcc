@@ -1,0 +1,146 @@
+[
+ {
+  "line": "K562_essential",
+  "k": 0,
+  "part": "whole profile",
+  "r_half": 0.3823,
+  "r_full": 0.5532,
+  "pdisc": 0.0327
+ },
+ {
+  "line": "K562_essential",
+  "k": 10,
+  "part": "projection",
+  "r_half": 0.9564,
+  "r_full": 0.9777,
+  "pdisc": 0.0752
+ },
+ {
+  "line": "K562_essential",
+  "k": 10,
+  "part": "residual",
+  "r_half": 0.2176,
+  "r_full": 0.3575,
+  "pdisc": 0.0393
+ },
+ {
+  "line": "K562_essential",
+  "k": 20,
+  "part": "projection",
+  "r_half": 0.9308,
+  "r_full": 0.9641,
+  "pdisc": 0.0613
+ },
+ {
+  "line": "K562_essential",
+  "k": 20,
+  "part": "residual",
+  "r_half": 0.1721,
+  "r_full": 0.2937,
+  "pdisc": 0.0414
+ },
+ {
+  "line": "K562_essential",
+  "k": 50,
+  "part": "projection",
+  "r_half": 0.9042,
+  "r_full": 0.9497,
+  "pdisc": 0.0464
+ },
+ {
+  "line": "K562_essential",
+  "k": 50,
+  "part": "residual",
+  "r_half": 0.1226,
+  "r_full": 0.2183,
+  "pdisc": 0.0602
+ },
+ {
+  "line": "K562_essential",
+  "k": 100,
+  "part": "projection",
+  "r_half": 0.8832,
+  "r_full": 0.938,
+  "pdisc": 0.0377
+ },
+ {
+  "line": "K562_essential",
+  "k": 100,
+  "part": "residual",
+  "r_half": 0.086,
+  "r_full": 0.1583,
+  "pdisc": 0.0965
+ },
+ {
+  "line": "RPE1",
+  "k": 0,
+  "part": "whole profile",
+  "r_half": 0.6374,
+  "r_full": 0.7785,
+  "pdisc": 0.0239
+ },
+ {
+  "line": "RPE1",
+  "k": 10,
+  "part": "projection",
+  "r_half": 0.9876,
+  "r_full": 0.9938,
+  "pdisc": 0.0572
+ },
+ {
+  "line": "RPE1",
+  "k": 10,
+  "part": "residual",
+  "r_half": 0.3275,
+  "r_full": 0.4934,
+  "pdisc": 0.0222
+ },
+ {
+  "line": "RPE1",
+  "k": 20,
+  "part": "projection",
+  "r_half": 0.979,
+  "r_full": 0.9894,
+  "pdisc": 0.0411
+ },
+ {
+  "line": "RPE1",
+  "k": 20,
+  "part": "residual",
+  "r_half": 0.2795,
+  "r_full": 0.4369,
+  "pdisc": 0.0223
+ },
+ {
+  "line": "RPE1",
+  "k": 50,
+  "part": "projection",
+  "r_half": 0.9621,
+  "r_full": 0.9807,
+  "pdisc": 0.0303
+ },
+ {
+  "line": "RPE1",
+  "k": 50,
+  "part": "residual",
+  "r_half": 0.2163,
+  "r_full": 0.3556,
+  "pdisc": 0.0217
+ },
+ {
+  "line": "RPE1",
+  "k": 100,
+  "part": "projection",
+  "r_half": 0.9569,
+  "r_full": 0.978,
+  "pdisc": 0.0244
+ },
+ {
+  "line": "RPE1",
+  "k": 100,
+  "part": "residual",
+  "r_half": 0.164,
+  "r_full": 0.2818,
+  "pdisc": 0.0505
+ }
+]

@@ -1,0 +1,97 @@
+{
+ "line": "K562_essential",
+ "stratum": "unstratified",
+ "gene_scale": "floor",
+ "n_genes": 1835,
+ "n_perturbations": 1835,
+ "rows": [
+  {
+   "what": "mean profile (baseline)",
+   "col_corr": 0.21411157149630589,
+   "pdisc": 0.49981993171668065,
+   "eig_max": NaN,
+   "shift": NaN
+  },
+  {
+   "what": "ORACLE 1-NN ceiling",
+   "col_corr": 0.3859999435795124,
+   "pdisc": 0.08916618876266942,
+   "eig_max": NaN,
+   "shift": NaN
+  },
+  {
+   "what": "ORACLE 5-NN ceiling",
+   "col_corr": 0.42975527356911436,
+   "pdisc": 0.10143638627321054,
+   "eig_max": NaN,
+   "shift": NaN
+  },
+  {
+   "what": "ORACLE 20-NN ceiling",
+   "col_corr": 0.42856160179215597,
+   "pdisc": 0.12644270054882198,
+   "eig_max": NaN,
+   "shift": NaN
+  },
+  {
+   "what": "IN-SAMPLE dense (lam=0.01)",
+   "col_corr": -0.0016163158814808197,
+   "pdisc": 0.5109193882432645,
+   "eig_max": 472.4187552943165,
+   "shift": 472.4687552943165
+  },
+  {
+   "what": "IN-SAMPLE curated signed (lam=0.01)",
+   "col_corr": 6.27266096180416e-05,
+   "pdisc": 0.49884263042321986,
+   "eig_max": -0.7272146321700547,
+   "shift": 0.0
+  },
+  {
+   "what": "IN-SAMPLE curated + complexes (lam=0.01)",
+   "col_corr": -0.0049346014710727176,
+   "pdisc": 0.47410463571829714,
+   "eig_max": 0.0018668883022387058,
+   "shift": 0.051866888302238706
+  },
+  {
+   "what": "IN-SAMPLE screened k=30 (lam=0.01)",
+   "col_corr": -0.02156128053333284,
+   "pdisc": 0.5377290596335046,
+   "eig_max": 0.011787899609697394,
+   "shift": 0.0617878996096974
+  },
+  {
+   "what": "IN-SAMPLE dense (lam=1.0)",
+   "col_corr": 0.0019302798269416922,
+   "pdisc": 0.48356594629448596,
+   "eig_max": 691.1383036425655,
+   "shift": 691.1883036425654
+  },
+  {
+   "what": "IN-SAMPLE curated signed (lam=1.0)",
+   "col_corr": 6.269407780445814e-05,
+   "pdisc": 0.4988423332808382,
+   "eig_max": -0.7272770602636212,
+   "shift": 0.0
+  },
+  {
+   "what": "IN-SAMPLE curated + complexes (lam=1.0)",
+   "col_corr": -0.004937284909898162,
+   "pdisc": 0.4740930471654103,
+   "eig_max": 0.0018442747917680764,
+   "shift": 0.05184427479176808
+  },
+  {
+   "what": "IN-SAMPLE screened k=30 (lam=1.0)",
+   "col_corr": -0.021564395571158627,
+   "pdisc": 0.5377308424877949,
+   "eig_max": 0.011784740442880939,
+   "shift": 0.061784740442880945
+  }
+ ],
+ "shared_component_median_r": 0.18507808986035584,
+ "variance_first_component": 0.1240706734261549,
+ "variance_top10": 0.3255559121754873,
+ "variance_top50": 0.44382462075180507
+}

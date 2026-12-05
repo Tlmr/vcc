@@ -1,0 +1,19 @@
+line,k,part,r_half,r_full,pdisc
+K562_essential,0,whole profile,0.3823,0.5532,0.0327
+K562_essential,10,projection,0.9564,0.9777,0.0752
+K562_essential,10,residual,0.2176,0.3575,0.0393
+K562_essential,20,projection,0.9308,0.9641,0.0613
+K562_essential,20,residual,0.1721,0.2937,0.0414
+K562_essential,50,projection,0.9042,0.9497,0.0464
+K562_essential,50,residual,0.1226,0.2183,0.0602
+K562_essential,100,projection,0.8832,0.938,0.0377
+K562_essential,100,residual,0.086,0.1583,0.0965
+RPE1,0,whole profile,0.6374,0.7785,0.0239
+RPE1,10,projection,0.9876,0.9938,0.0572
+RPE1,10,residual,0.3275,0.4934,0.0222
+RPE1,20,projection,0.979,0.9894,0.0411
+RPE1,20,residual,0.2795,0.4369,0.0223
+RPE1,50,projection,0.9621,0.9807,0.0303
+RPE1,50,residual,0.2163,0.3556,0.0217
+RPE1,100,projection,0.9569,0.978,0.0244
+RPE1,100,residual,0.164,0.2818,0.0505

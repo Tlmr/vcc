@@ -1,0 +1,11 @@
+line,split,geometry,target_gene_excluded,n_perturbations,n_genes,pdisc,first
+K562,zeroshot,l1,False,1383,2000,0.3443,0.0051
+K562,zeroshot,l2,False,1383,2000,0.3233,0.0080
+K562,zeroshot,cosine,False,1383,2000,0.2683,0.0268
+K562,zeroshot,z-cosine,False,1383,2000,0.2691,0.0268
+K562,zeroshot,z-l1,False,1383,2000,0.3666,0.0217
+K562,zeroshot,l1,True,1383,2000,0.3442,0.0051
+K562,zeroshot,l2,True,1383,2000,0.3230,0.0080
+K562,zeroshot,cosine,True,1383,2000,0.2682,0.0318
+K562,zeroshot,z-cosine,True,1383,2000,0.2691,0.0325
+K562,zeroshot,z-l1,True,1383,2000,0.3684,0.0217

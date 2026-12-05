@@ -1,0 +1,145 @@
+{
+ "line": "RPE1",
+ "rows": [
+  {
+   "features": "genes (no aggregation)",
+   "r_half_median": 0.27326308442944097,
+   "r_full_spearman_brown": 0.42923271360198473,
+   "pdisc_replicate": 0.09326747648648268,
+   "frac_ranked_first": 0.2866629773104593,
+   "n_features": 8744
+  },
+  {
+   "features": "Reactome",
+   "n_sets": 1771,
+   "r_half_median": 0.5625944724707547,
+   "r_full_spearman_brown": 0.7200773871690297,
+   "pdisc_replicate": 0.1451354122426567,
+   "frac_ranked_first": 0.2119535141117875,
+   "n_features": 1771,
+   "null_r_full": 0.43233555283585645,
+   "null_pdisc": 0.1182846209615492
+  },
+  {
+   "features": "KEGG",
+   "n_sets": 349,
+   "r_half_median": 0.5533888893252733,
+   "r_full_spearman_brown": 0.7124924004904426,
+   "pdisc_replicate": 0.13738286140829223,
+   "frac_ranked_first": 0.19811842833425566,
+   "n_features": 349,
+   "null_r_full": 0.468678666128365,
+   "null_pdisc": 0.16665563536903671
+  },
+  {
+   "features": "WikiPathways",
+   "n_sets": 767,
+   "r_half_median": 0.4806031947155762,
+   "r_full_spearman_brown": 0.6491991864273939,
+   "pdisc_replicate": 0.12639017332007127,
+   "frac_ranked_first": 0.2119535141117875,
+   "n_features": 767,
+   "null_r_full": 0.41401887118223196,
+   "null_pdisc": 0.1295261260963118
+  },
+  {
+   "features": "complexes (CORUM/hu.MAP)",
+   "n_sets": 464,
+   "r_half_median": 0.496146867911521,
+   "r_full_spearman_brown": 0.6632328397065655,
+   "pdisc_replicate": 0.2052222775829937,
+   "frac_ranked_first": 0.13613724405091313,
+   "n_features": 464,
+   "null_r_full": 0.4259581333446878,
+   "null_pdisc": 0.1406655917279976
+  },
+  {
+   "features": "MSigDB Hallmark",
+   "n_sets": 50,
+   "r_half_median": 0.7616511657083948,
+   "r_full_spearman_brown": 0.8647014579667023,
+   "pdisc_replicate": 0.16721884439803125,
+   "frac_ranked_first": 0.16104039845047038,
+   "n_features": 50,
+   "null_r_full": 0.4787256305501101,
+   "null_pdisc": 0.2516674112792567
+  },
+  {
+   "features": "MSigDB C2:CGP (perturbation signatures)",
+   "n_sets": 3184,
+   "r_half_median": 0.6182899609290498,
+   "r_full_spearman_brown": 0.764127536914452,
+   "pdisc_replicate": 0.12950406350105195,
+   "frac_ranked_first": 0.2634200332042059,
+   "n_features": 3184,
+   "null_r_full": 0.42798293743110355,
+   "null_pdisc": 0.11585313910895305
+  },
+  {
+   "features": "MSigDB C2:CP (canonical pathways)",
+   "n_sets": 3292,
+   "r_half_median": 0.520821802694865,
+   "r_full_spearman_brown": 0.6849215362009927,
+   "pdisc_replicate": 0.1378470951835516,
+   "frac_ranked_first": 0.21638074156059767,
+   "n_features": 3292,
+   "null_r_full": 0.4359256011157812,
+   "null_pdisc": 0.10729591639747237
+  },
+  {
+   "features": "MSigDB C3:TFT (TF targets)",
+   "n_sets": 1071,
+   "r_half_median": 0.4795287904823613,
+   "r_full_spearman_brown": 0.6482182618778558,
+   "pdisc_replicate": 0.14706772787749867,
+   "frac_ranked_first": 0.19203099059214168,
+   "n_features": 1071,
+   "null_r_full": 0.41509311798790005,
+   "null_pdisc": 0.15535897374612448
+  },
+  {
+   "features": "MSigDB C5:GO-BP",
+   "n_sets": 5427,
+   "r_half_median": 0.45861636542783835,
+   "r_full_spearman_brown": 0.6288375426163794,
+   "pdisc_replicate": 0.12877078863359606,
+   "frac_ranked_first": 0.2379634753735473,
+   "n_features": 5427,
+   "null_r_full": 0.43011326639213315,
+   "null_pdisc": 0.10183450479585664
+  },
+  {
+   "features": "MSigDB C5:GO-CC",
+   "n_sets": 812,
+   "r_half_median": 0.5479824104958606,
+   "r_full_spearman_brown": 0.7079956552223704,
+   "pdisc_replicate": 0.1662897639976442,
+   "frac_ranked_first": 0.20420586607636967,
+   "n_features": 812,
+   "null_r_full": 0.44452011656290746,
+   "null_pdisc": 0.12900489728329784
+  },
+  {
+   "features": "MSigDB C6 (oncogenic)",
+   "n_sets": 187,
+   "r_half_median": 0.6001974127864368,
+   "r_full_spearman_brown": 0.7501542097125481,
+   "pdisc_replicate": 0.148894633334988,
+   "frac_ranked_first": 0.18262313226342003,
+   "n_features": 187,
+   "null_r_full": 0.43008043248110694,
+   "null_pdisc": 0.19114572895734014
+  },
+  {
+   "features": "everything pooled",
+   "n_sets": 17374,
+   "r_half_median": 0.5276034432800697,
+   "r_full_spearman_brown": 0.690759693690137,
+   "pdisc_replicate": 0.12879162552911927,
+   "frac_ranked_first": 0.2468179302711677,
+   "n_features": 17374,
+   "null_r_full": 0.43231505065620196,
+   "null_pdisc": 0.0977835671662006
+  }
+ ]
+}

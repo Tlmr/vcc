@@ -1,0 +1,33 @@
+# data (pulled from GCS, not versioned)
+data/raw/
+data/processed/
+data/external/
+data/proc/*
+!data/proc/README.md
+*.h5ad
+*.h5
+*.parquet
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# env / secrets
+.env
+*.key
+gcs-key.json
+
+# jupyter / experiment tracking
+wandb/
+mlruns/
+lightning_logs/
+.cache/
+
+# editor / claude
+.claude/
+.DS_Store
+external/

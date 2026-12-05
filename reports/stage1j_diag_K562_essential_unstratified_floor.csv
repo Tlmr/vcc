@@ -1,0 +1,13 @@
+what,col_corr,pdisc,eig_max,shift
+mean profile (baseline),0.2141,0.4998,,
+ORACLE 1-NN ceiling,0.3860,0.0892,,
+ORACLE 5-NN ceiling,0.4298,0.1014,,
+ORACLE 20-NN ceiling,0.4286,0.1264,,
+IN-SAMPLE dense (lam=0.01),-0.0016,0.5109,472.4188,472.4688
+IN-SAMPLE curated signed (lam=0.01),0.0001,0.4988,-0.7272,0.0000
+IN-SAMPLE curated + complexes (lam=0.01),-0.0049,0.4741,0.0019,0.0519
+IN-SAMPLE screened k=30 (lam=0.01),-0.0216,0.5377,0.0118,0.0618
+IN-SAMPLE dense (lam=1.0),0.0019,0.4836,691.1383,691.1883
+IN-SAMPLE curated signed (lam=1.0),0.0001,0.4988,-0.7273,0.0000
+IN-SAMPLE curated + complexes (lam=1.0),-0.0049,0.4741,0.0018,0.0518
+IN-SAMPLE screened k=30 (lam=1.0),-0.0216,0.5377,0.0118,0.0618

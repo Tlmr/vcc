@@ -1,0 +1,22 @@
+{
+ "cells": 360000,
+ "genes": 18533,
+ "cells_per_pert": 400,
+ "contexts": {
+  "D": {
+   "targets_with_features": 300,
+   "targets_without": 0,
+   "median_ratio_deviation": 0.043553322553634644
+  },
+  "E": {
+   "targets_with_features": 300,
+   "targets_without": 0,
+   "median_ratio_deviation": 0.043553322553634644
+  },
+  "F": {
+   "targets_with_features": 300,
+   "targets_without": 0,
+   "median_ratio_deviation": 0.043553322553634644
+  }
+ }
+}

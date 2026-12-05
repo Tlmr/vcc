@@ -1,0 +1,9 @@
+{
+ "n_perturbations": 300,
+ "cells_per_pert": 150,
+ "means": {
+  "overlap_at_N": 0.0362,
+  "mae": 0.0561,
+  "discrimination_score_l1": 0.5067
+ }
+}

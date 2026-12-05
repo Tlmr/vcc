@@ -1,0 +1,144 @@
+{
+ "lines": [
+  "RPE1",
+  "K562_essential"
+ ],
+ "shared_targets": 2055,
+ "shared_targets_powered": 1875,
+ "cross_line_spearman": {
+  "tv": {
+   "rho": 0.4629658917663667,
+   "p": 3.07467564018845e-100,
+   "n": 1875
+  },
+  "excess_tv": {
+   "rho": 0.4472489534825979,
+   "p": 6.947622488425707e-93,
+   "n": 1875
+  },
+  "de_rms_log2fc": {
+   "rho": 0.5675435266584147,
+   "p": 2.479427792975215e-160,
+   "n": 1875
+  },
+  "comp_share": {
+   "rho": 0.2985814058992321,
+   "p": 6.453866939763384e-40,
+   "n": 1875
+  },
+  "w_G1": {
+   "rho": 0.42952006732488096,
+   "p": 4.857305140575095e-85,
+   "n": 1875
+  }
+ },
+ "per_line": {
+  "RPE1": {
+   "median_tv": 0.2976,
+   "median_tv_floor": 0.0651,
+   "median_de_rms_log2fc": 0.3375,
+   "median_cells": 75.0,
+   "median_comp_share": 0.329,
+   "median_comp_share_top_decile": 0.46015,
+   "ntc_w_G1": 0.2612973443622116,
+   "median_w_G1_top_decile": 0.9097500000000001,
+   "frac_top_decile_w_G1_gt_0.9": 0.5478723404255319,
+   "arrest_vs_collapse": [
+    {
+     "line": "RPE1",
+     "phase": "G1",
+     "ntc_cells": 3001,
+     "top_decile_cells": 10082,
+     "ntc_loglib": 4.048830032348633,
+     "top_loglib": 4.034789085388184,
+     "delta_loglib": -0.014040946960449219,
+     "ntc_S_score": -0.184639111161232,
+     "top_S_score": -0.2142183929681778,
+     "ntc_G2M_score": -0.332032173871994,
+     "top_G2M_score": -0.3718293309211731
+    },
+    {
+     "line": "RPE1",
+     "phase": "S",
+     "ntc_cells": 3843,
+     "top_decile_cells": 510,
+     "ntc_loglib": 4.070923805236816,
+     "top_loglib": 4.100715160369873,
+     "delta_loglib": 0.02979135513305664,
+     "ntc_S_score": 0.25449997186660767,
+     "top_S_score": 0.18299171328544617,
+     "ntc_G2M_score": -0.052834510803222656,
+     "top_G2M_score": -0.09120699763298035
+    },
+    {
+     "line": "RPE1",
+     "phase": "G2M",
+     "ntc_cells": 4641,
+     "top_decile_cells": 709,
+     "ntc_loglib": 4.080373764038086,
+     "top_loglib": 4.14795446395874,
+     "delta_loglib": 0.0675806999206543,
+     "ntc_S_score": 0.07371106743812561,
+     "top_S_score": 0.016353517770767212,
+     "ntc_G2M_score": 0.4698598384857178,
+     "top_G2M_score": 0.3417286276817322
+    }
+   ]
+  },
+  "K562_essential": {
+   "median_tv": 0.0721,
+   "median_tv_floor": 0.0484,
+   "median_de_rms_log2fc": 0.2008,
+   "median_cells": 124.0,
+   "median_comp_share": 0.062,
+   "median_comp_share_top_decile": 0.08455,
+   "ntc_w_G1": 0.162005425123936,
+   "median_w_G1_top_decile": 0.3249,
+   "frac_top_decile_w_G1_gt_0.9": 0.0,
+   "arrest_vs_collapse": [
+    {
+     "line": "K562_essential",
+     "phase": "G1",
+     "ntc_cells": 1732,
+     "top_decile_cells": 8220,
+     "ntc_loglib": 4.063277244567871,
+     "top_loglib": 3.9227254390716553,
+     "delta_loglib": -0.14055180549621582,
+     "ntc_S_score": -0.08272610604763031,
+     "top_S_score": -0.2547299861907959,
+     "ntc_G2M_score": -0.13084378838539124,
+     "top_G2M_score": -0.2592962384223938
+    },
+    {
+     "line": "K562_essential",
+     "phase": "S",
+     "ntc_cells": 4654,
+     "top_decile_cells": 6695,
+     "ntc_loglib": 4.119800090789795,
+     "top_loglib": 4.060319900512695,
+     "delta_loglib": -0.05948019027709961,
+     "ntc_S_score": 0.12783780694007874,
+     "top_S_score": 0.13351640105247498,
+     "ntc_G2M_score": -0.09718391299247742,
+     "top_G2M_score": -0.08122953772544861
+    },
+    {
+     "line": "K562_essential",
+     "phase": "G2M",
+     "ntc_cells": 4305,
+     "top_decile_cells": 7580,
+     "ntc_loglib": 4.203522205352783,
+     "top_loglib": 4.104111671447754,
+     "delta_loglib": -0.0994105339050293,
+     "ntc_S_score": -0.10334688425064087,
+     "top_S_score": -0.10208152234554291,
+     "ntc_G2M_score": 0.20354211330413818,
+     "top_G2M_score": 0.2044057548046112
+    }
+   ]
+  }
+ },
+ "tv_ratio_RPE1_over_K562": 4.127600554785021,
+ "de_rms_ratio_RPE1_over_K562": 1.6807768924302788,
+ "verdict": "composition shift is line-specific: RPE1 shifts 4.1x more than K562 on the same genes while responding only 1.7x more strongly, and RPE1's arrested cells keep a normal library size while K562's G1 cells under the same knockdowns are depleted. Reading 1 (real p53-dependent G1 arrest in RPE1) is supported; the collapse artefact is the smaller effect and, where it appears, it appears in K562."
+}

@@ -1,0 +1,76 @@
+{
+ "line": "K562_essential",
+ "subsystem_genes": 1835,
+ "by_source": [
+  {
+   "source": "Reactome",
+   "n_sets": 2868,
+   "genes_in_source": 11990,
+   "of_them_measured": 5374,
+   "of_them_perturbed": 1511,
+   "sets_size_4_80": 1925,
+   "fully_perturbed_modules": 1,
+   "modules_80pct_perturbed": 55,
+   "subsystem_genes_in_such_modules": 300
+  },
+  {
+   "source": "KEGG",
+   "n_sets": 372,
+   "genes_in_source": 9263,
+   "of_them_measured": 3791,
+   "of_them_perturbed": 1038,
+   "sets_size_4_80": 185,
+   "fully_perturbed_modules": 0,
+   "modules_80pct_perturbed": 0,
+   "subsystem_genes_in_such_modules": 0
+  },
+  {
+   "source": "WikiPathways",
+   "n_sets": 989,
+   "genes_in_source": 8936,
+   "of_them_measured": 4200,
+   "of_them_perturbed": 1063,
+   "sets_size_4_80": 819,
+   "fully_perturbed_modules": 1,
+   "modules_80pct_perturbed": 4,
+   "subsystem_genes_in_such_modules": 101
+  },
+  {
+   "source": "complexes (CORUM/hu.MAP)",
+   "n_sets": 2849,
+   "genes_in_source": 3884,
+   "of_them_measured": 2820,
+   "of_them_perturbed": 1114,
+   "sets_size_4_80": 847,
+   "fully_perturbed_modules": 51,
+   "modules_80pct_perturbed": 75,
+   "subsystem_genes_in_such_modules": 499
+  }
+ ],
+ "added_over_complexes": [
+  {
+   "source": "Reactome",
+   "genes_in_modules": 300,
+   "new_vs_complexes": 77
+  },
+  {
+   "source": "KEGG",
+   "genes_in_modules": 0,
+   "new_vs_complexes": 0
+  },
+  {
+   "source": "WikiPathways",
+   "genes_in_modules": 101,
+   "new_vs_complexes": 26
+  },
+  {
+   "source": "union of all four",
+   "genes_in_modules": 585,
+   "new_vs_complexes": 86
+  }
+ ],
+ "n_modules": 187,
+ "module_size_median": 8.0,
+ "subsystem_genes_covered": 585,
+ "subsystem_fraction_covered": 0.3188010899182561
+}

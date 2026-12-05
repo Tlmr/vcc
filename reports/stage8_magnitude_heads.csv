@@ -1,0 +1,16 @@
+case,magnitude,l1,l2,z-cosine
+K562 within,no magnitude model,0.3677,0.3528,0.2166
+K562 within,joint 11k head,0.2823,0.2547,0.2166
+K562 within,DepMap head,0.2912,0.2642,0.2166
+K562 within,average of heads,0.2837,0.2549,0.2166
+K562 within,oracle,0.255,0.2215,0.2166
+RPE1 within,no magnitude model,0.3888,0.363,0.2539
+RPE1 within,joint 11k head,0.2908,0.2668,0.2539
+RPE1 within,DepMap head,0.289,0.2682,0.2539
+RPE1 within,average of heads,0.2864,0.2644,0.2539
+RPE1 within,oracle,0.2628,0.236,0.2539
+cross-line,no magnitude model,0.4801,0.4798,0.3526
+cross-line,joint 11k head,0.4112,0.4007,0.3526
+cross-line,DepMap head,0.4079,0.4006,0.3526
+cross-line,average of heads,0.4094,0.4001,0.3526
+cross-line,oracle,0.3938,0.3772,0.3526

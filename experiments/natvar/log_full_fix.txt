@@ -1,0 +1,12 @@
+controls: 12013 cells x 8882 genes
+  residualize: 8 confounders (log lib, 5 PC, S, G2M)
+  training genes: 1096
+  usable: 1096 genes
+
+[full_fix] Pearson on the top-200 DE genes, 1096 genes
+      natvar_raw  natvar_cal  baseline_mean   combo
+mean     -0.0214     -0.0214         0.3806  0.3748
+50%      -0.0182     -0.0182         0.4304  0.4279
+  MAE over all genes: zero 0.0387  natvar_cal 0.0387  mean-delta 0.0377
+  median best alpha 0.40 -> r 0.4440
+  natvar_cal vs control expression: rho 0.043 | vs the binned spread sxx: rho -0.102 | vs the non-zero fraction: rho 0.045

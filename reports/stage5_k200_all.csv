@@ -1,0 +1,9 @@
+line,setting,coef_r,pdisc,col_corr,first
+K562_essential,"within-line, features",0.1832,0.1707,0.3973,0.0183
+K562_essential,"within-line, degree-shuffled null",0.0045,0.4918,0.0206,0.0006
+K562_essential,"within-line, mean baseline",,0.5000,-0.0864,0.0006
+RPE1,"within-line, features",0.1757,0.2209,0.4336,0.0186
+RPE1,"within-line, degree-shuffled null",0.0094,0.4729,0.0555,0.0006
+RPE1,"within-line, mean baseline",,0.5000,-0.0945,0.0006
+K562_essential -> RPE1,"cross-line, held-out genes",0.0372,0.3158,0.1307,0.0127
+K562_essential -> RPE1,"cross-line, mean baseline",,0.5000,-0.0354,0.0008

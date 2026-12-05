@@ -1,0 +1,10 @@
+case,scaling,l1,l2,z-cosine
+K562 within,as predicted,0.3704,0.3558,0.2185
+K562 within,predicted magnitude,0.291,0.2613,0.2185
+K562 within,oracle magnitude,0.2588,0.2247,0.2185
+RPE1 within,as predicted,0.3915,0.3666,0.2594
+RPE1 within,predicted magnitude,0.3044,0.2795,0.2594
+RPE1 within,oracle magnitude,0.2688,0.2418,0.2594
+cross-line,as predicted,0.4803,0.48,0.3579
+cross-line,predicted magnitude,0.4541,0.4524,0.3579
+cross-line,oracle magnitude,0.3961,0.3798,0.3579
